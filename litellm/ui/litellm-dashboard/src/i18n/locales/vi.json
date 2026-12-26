@@ -1,345 +1,4 @@
 {
-  "conversationChat": {
-    "backToDashboard": "Về dashboard",
-    "messages": "Tin nhắn trong hội thoại",
-    "emptyThread": "Gửi tin nhắn để bắt đầu hội thoại.",
-    "you": "Bạn",
-    "assistant": "Trợ lý",
-    "readOnly": "Agent này không còn khả dụng. Bạn vẫn có thể đọc hội thoại.",
-    "message": "Tin nhắn",
-    "writeMessage": "Viết tin nhắn",
-    "agent": "Agent A2A",
-    "turnModel": "Model cho lượt này",
-    "tools": "Công cụ",
-    "toolRunning": "Đang chạy",
-    "toolDone": "Xong",
-    "toolFailed": "Thất bại",
-    "scrollToBottom": "Cuộn đến tin nhắn mới nhất",
-    "toolsUsed": "Đã dùng {{count}} công cụ",
-    "stop": "Dừng",
-    "send": "Gửi",
-    "saved": "Hội thoại đã lưu",
-    "new": "Chat mới",
-    "loadMore": "Tải thêm",
-    "title": "Tiêu đề hội thoại",
-    "save": "Lưu",
-    "cancel": "Huỷ",
-    "rename": "Đổi tên",
-    "delete": "Xoá",
-    "deleteTitle": "Xoá hội thoại này?",
-    "deleteDescription": "Thao tác này xoá vĩnh viễn các tin nhắn đã lưu.",
-    "welcome": "Tôi giúp gì được cho bạn?",
-    "chooseBackend": "Chọn một model hoặc agent A2A để bắt đầu. Agent sẽ gắn cố định với hội thoại.",
-    "renewalPrompt": "Soạn thư hỏi thăm trước kỳ gia hạn",
-    "meetingPrompt": "Chuẩn bị cho buổi họp với khách hàng",
-    "nextStepsPrompt": "Tóm tắt các bước tiếp theo",
-    "draft": "Tin nhắn nháp",
-    "draftPlaceholder": "Bắt đầu bằng một câu hỏi hoặc chọn một prompt",
-    "backend": "Backend hội thoại",
-    "noBackends": "Không có model hay agent nào",
-    "models": "Model",
-    "agents": "Agent A2A",
-    "start": "Bắt đầu chat"
-  },
-  "lensCollection": {
-    "messageContent": "Gồm cả prompt và phản hồi",
-    "headline": "Hiểu token của bạn được dùng vào đâu",
-    "copy": "Tìm hiểu công ty bạn chi bao nhiêu cho các việc như review code và hỗ trợ khách hàng. Dùng request thực để thử các model rẻ hơn và xây dựng guardrail.",
-    "askAdmin": "Hãy nhờ quản trị viên gateway kết nối Lens.",
-    "check": "Kiểm tra kết nối",
-    "unreachable": "Không thể kết nối tới Lens. Kiểm tra bản triển khai rồi thử lại.",
-    "default": "Mặc định của gateway",
-    "rule": "Quy tắc thu thập",
-    "find": "Tìm tổ chức, nhóm, người dùng hoặc key",
-    "previous": "Trước",
-    "next": "Tiếp",
-    "noMatch": "Không có kết quả khớp.",
-    "noRules": "Không có ngoại lệ. Áp dụng mặc định của gateway.",
-    "chooseScope": "Thêm quy tắc",
-    "contentLocked": "Cài đặt này do bản triển khai của bạn quản lý.",
-    "contentHelp": "Khi bật, người có quyền xem trace có thể đọc tin nhắn. Cài đặt này áp dụng cho dữ liệu gateway thu thập, không áp dụng cho telemetry do ứng dụng tự tải lên.",
-    "contentNeedsDefault": "Chọn mặc định của gateway trong phần Thu thập trace trước khi thay đổi mục này.",
-    "yourCollection": "Cài đặt thu thập của bạn",
-    "scopes": {
-      "organization": "Tổ chức",
-      "team": "Nhóm",
-      "user": "Người dùng",
-      "key": "Virtual key"
-    },
-    "choices": {
-      "inherit": "Kế thừa",
-      "on": "Bật",
-      "off": "Tắt"
-    },
-    "modes": {
-      "selected": "Chỉ mục đã chọn",
-      "everyone": "Tất cả mọi người",
-      "paused": "Tạm dừng"
-    },
-    "reasons": {
-      "unconfigured": "Chưa thiết lập thu thập trên gateway",
-      "gateway": "Mặc định của gateway",
-      "key": "Quy tắc của key",
-      "user": "Quy tắc của người dùng",
-      "team": "Quy tắc của nhóm",
-      "organization": "Quy tắc của tổ chức",
-      "paused": "Gateway đang tạm dừng",
-      "excluded": "Bị quản trị viên loại trừ",
-      "optedOut": "Người dùng đã từ chối"
-    },
-    "ruleFor": "Quy tắc thu thập cho {{name}}",
-    "rules": "Quy tắc thu thập",
-    "ruleHelp": "Đặt ngoại lệ cho tổ chức, nhóm, người dùng hoặc key.",
-    "name": "Tên",
-    "scope": "Phạm vi",
-    "effective": "Đang thu thập",
-    "search": "Tìm theo tên",
-    "dataPrivacy": "Dữ liệu và quyền riêng tư",
-    "optOutHelp": "Mọi người có thể từ chối trong menu tài khoản hoặc ngay tại đây trong Lens. Lựa chọn từ chối đã lưu luôn được áp dụng.",
-    "settings": "Cài đặt Lens",
-    "collectionTab": "Thu thập trace",
-    "privacyTab": "Quyền riêng tư",
-    "setupDefaultHelp": "Các key và nhóm đã bị loại khỏi Lens vẫn giữ trạng thái tắt. Bạn có thể xem lại bên dưới. Prompt và phản hồi được thu thập trừ khi bạn tắt trong mục Quyền riêng tư.",
-    "defaultHelp": "Chọn request qua gateway của ai sẽ hiển thị trong Lens.",
-    "modeHelp": {
-      "selected": "Chỉ thu thập các phạm vi bạn bật.",
-      "everyone": "Mặc định thu thập trên toàn gateway.",
-      "paused": "Dừng mọi hoạt động thu thập mới."
-    },
-    "yourKeys": "Virtual key của bạn",
-    "connectedShort": "Đã kết nối",
-    "manageHelp": "Quản lý những request nào gateway gửi tới Lens.",
-    "memberHelp": "Quản lý cách Lens thu thập request của bạn qua gateway.",
-    "yourApps": "Ứng dụng của bạn",
-    "inheritRule": "Dùng cài đặt kế thừa",
-    "keyInherits": "Việc thu thập của Lens theo cài đặt Lens của gateway.",
-    "override": "Đặt chế độ thu thập Lens cho tài nguyên này",
-    "formPaused": "Lens đang tạm dừng thu thập trên gateway này."
-  },
-  "controlPlane": {
-    "dashboardMode": "Chế độ dashboard",
-    "fleetMode": "Fleet",
-    "dataplaneChanged": "Dataplane đã thay đổi. Các thay đổi còn lại chưa được gửi.",
-    "legacyActions": {
-      "createServiceAccountKey": "Tạo key cho service account",
-      "bulkMoveKeysToTeam": "Chuyển hàng loạt key sang nhóm",
-      "bulkAssignKeysToUser": "Gán hàng loạt key cho người dùng",
-      "bulkSetKeyBudgets": "Đặt ngân sách hàng loạt cho key",
-      "bulkDeleteKeys": "Xoá hàng loạt key",
-      "keyDetails": "Chi tiết key",
-      "regenerateKey": "Tạo lại key",
-      "blockKey": "Chặn key",
-      "unblockKey": "Bỏ chặn key",
-      "resetKeySpend": "Đặt lại chi tiêu của key",
-      "copyKeyId": "Sao chép ID key",
-      "copyKeyAlias": "Sao chép alias của key",
-      "availableTeams": "Nhóm khả dụng",
-      "teamDetails": "Chi tiết nhóm",
-      "addTeamMember": "Thêm thành viên nhóm",
-      "bulkAddTeamMembers": "Thêm hàng loạt thành viên nhóm",
-      "editTeamMember": "Sửa thành viên nhóm",
-      "removeTeamMember": "Gỡ thành viên nhóm",
-      "teamPermissions": "Quyền của nhóm",
-      "editTeamMemberDefaults": "Sửa mặc định cho thành viên nhóm",
-      "viewTeamMemberKeys": "Xem key của thành viên nhóm",
-      "bulkEditUsers": "Sửa người dùng hàng loạt",
-      "userDetails": "Chi tiết người dùng",
-      "resetUserPassword": "Đặt lại mật khẩu người dùng",
-      "addUserToTeam": "Thêm người dùng vào nhóm",
-      "removeUserFromTeam": "Gỡ người dùng khỏi nhóm",
-      "autoRouters": "Auto router",
-      "passThroughEndpoints": "Endpoint pass-through",
-      "modelHealth": "Tình trạng model",
-      "modelRetrySettings": "Cài đặt thử lại của model",
-      "modelGroupAliases": "Alias nhóm model",
-      "accessGroupBudgets": "Ngân sách nhóm truy cập",
-      "priceData": "Dữ liệu giá",
-      "refreshModels": "Làm mới model",
-      "modelDetails": "Chi tiết model",
-      "testModel": "Kiểm thử model",
-      "modelHealthCheck": "Chạy kiểm tra tình trạng model",
-      "copyModelName": "Sao chép tên model",
-      "budgetFilters": "Bộ lọc ngân sách",
-      "organizationFilters": "Bộ lọc tổ chức",
-      "organizationDetails": "Chi tiết tổ chức",
-      "addOrganizationMember": "Thêm thành viên tổ chức",
-      "editOrganizationMember": "Sửa thành viên tổ chức",
-      "removeOrganizationMember": "Gỡ thành viên tổ chức",
-      "guardrailGarden": "Guardrail Garden",
-      "createCustomGuardrail": "Tạo guardrail bằng code tuỳ chỉnh",
-      "guardrailPlayground": "Playground guardrail",
-      "guardrailSubmissions": "Guardrail chờ duyệt",
-      "teamGuardrails": "Guardrail của nhóm",
-      "guardrailDetails": "Chi tiết guardrail",
-      "editGuardrailCode": "Sửa code guardrail",
-      "testGuardrail": "Kiểm thử guardrail",
-      "approveGuardrail": "Phê duyệt guardrail đã gửi",
-      "rejectGuardrail": "Từ chối guardrail đã gửi",
-      "importMcpServers": "Nhập MCP server",
-      "discoverMcpServers": "Khám phá MCP server",
-      "mcpSubmissions": "MCP server chờ duyệt",
-      "mcpToolsets": "Bộ công cụ MCP",
-      "mcpStandards": "Tiêu chuẩn MCP",
-      "mcpServerDetails": "Chi tiết MCP server",
-      "connectMcpServer": "Kết nối MCP server",
-      "testMcpTool": "Kiểm thử công cụ MCP",
-      "mcpPermissions": "Quyền MCP",
-      "mcpCosts": "Chi phí MCP",
-      "mcpUserCredentials": "Thông tin xác thực MCP của người dùng",
-      "refreshMcpUserCredentials": "Làm mới thông tin xác thực MCP của người dùng",
-      "revokeMcpUserCredential": "Thu hồi thông tin xác thực MCP của người dùng",
-      "approveMcpServer": "Phê duyệt MCP server đã gửi",
-      "rejectMcpServer": "Từ chối MCP server đã gửi",
-      "userConnections": "Kết nối của người dùng",
-      "credentialDetails": "Chi tiết thông tin xác thực",
-      "connectCredential": "Kết nối nhà cung cấp",
-      "disconnectCredential": "Ngắt kết nối nhà cung cấp"
-    },
-    "overview": "Tổng quan",
-    "virtualKeys": "Virtual key",
-    "teams": "Nhóm",
-    "users": "Người dùng",
-    "models": "Model",
-    "budgets": "Ngân sách",
-    "organizations": "Tổ chức",
-    "guardrails": "Guardrail",
-    "mcpServers": "MCP server",
-    "fleetModels": "Model của Fleet",
-    "fleetModelsDescription": "Xem các model đã triển khai trên những dataplane bạn có quyền truy cập.",
-    "fleetTeamsDescription": "Xem các nhóm và chi tiêu của họ trên các dataplane của bạn.",
-    "fleetUsageDescription": "Xem chi tiêu, request và token trên các dataplane của bạn.",
-    "dataplanesDescription": "Xem và quản lý các proxy đã kết nối với control plane.",
-    "rolesDescription": "Quản lý vai trò của control plane và các scope mà vai trò cấp.",
-    "fleetTeams": "Nhóm của Fleet",
-    "fleetUsage": "Mức dùng của Fleet",
-    "dataplanes": "Dataplane",
-    "roles": "Vai trò",
-    "auditLog": "Nhật ký kiểm tra",
-    "proxySettings": "Cài đặt proxy",
-    "noInference": "Không thể chạy inference qua control plane.",
-    "noProxySettings": "Dashboard này không quản lý cài đặt proxy.",
-    "requiresScope": "Yêu cầu {{scope}}.",
-    "summary": "Tóm tắt",
-    "daily": "Hằng ngày",
-    "top": "Hàng đầu",
-    "loadingView": "Đang tải {{view}}…",
-    "dataplaneId": "ID dataplane",
-    "name": "Tên",
-    "allowInsecureHttp": "Cho phép HTTP không an toàn",
-    "savingReplacesAllCredentialSettingsReenterCredentialsYouWantToRetain": "Khi lưu, toàn bộ cài đặt thông tin xác thực sẽ bị thay thế. Hãy nhập lại những thông tin xác thực bạn muốn giữ.",
-    "serviceToken": "Service token",
-    "serviceTokenValue": "Giá trị service token",
-    "oidcTokenExchange": "Trao đổi token OIDC",
-    "tokenEndpoint": "Endpoint token",
-    "clientId": "Client ID",
-    "clientSecret": "Client secret",
-    "audience": "Audience",
-    "scope": "Scope",
-    "profile": "Hồ sơ",
-    "edit": "Sửa",
-    "delete": "Xoá",
-    "loadTheRegistryBeforeCreatingAnEntry": "Tải registry trước khi tạo mục mới.",
-    "loading": "Đang tải",
-    "loadingRegistry": "Đang tải registry {{label}}…",
-    "createResource": "Tạo {{label}}",
-    "editResource": "Sửa {{label}}",
-    "deleteResource": "Xoá {{label}}",
-    "confirmDeleteResource": "Xoá {{id}}? Không thể hoàn tác.",
-    "dataplaneResource": "dataplane",
-    "roleResource": "vai trò",
-    "idExists": "Mã định danh này đã tồn tại. Dùng Sửa để cập nhật.",
-    "managedByConfig": "Được quản lý bằng cấu hình; chỉ đọc.",
-    "requiresFleetWide": "Yêu cầu quyền truy cập dataplane trên toàn Fleet.",
-    "confirmPermanentDelete": "? Không thể hoàn tác.",
-    "roleName": "Tên vai trò",
-    "none": "không có",
-    "replaceInheritedRole": "Scope đang có hiệu lực: {{scopes}}. Nhập đầy đủ danh sách scope trực tiếp cần lưu. Scope kế thừa không được sao chép vào trường này.",
-    "directScopesCommaSeparated": "Scope trực tiếp (phân tách bằng dấu phẩy)",
-    "inheritedRolesCommaSeparated": "Vai trò kế thừa (phân tách bằng dấu phẩy)",
-    "replaceTheExistingDirectScopesWithTheValuesEnteredAbove": "Thay các scope trực tiếp hiện có bằng các giá trị nhập ở trên.",
-    "confirmDelete": "Xác nhận xoá",
-    "save": "Lưu",
-    "cancel": "Huỷ",
-    "credentials": "Thông tin xác thực",
-    "source": "Nguồn",
-    "actions": "Thao tác",
-    "configReadonly": "Cấu hình (chỉ đọc)",
-    "runtime": "Runtime",
-    "effectiveScopes": "Scope có hiệu lực",
-    "inheritedRoles": "Vai trò kế thừa",
-    "latest100EventsVisibleToThisSession": "100 sự kiện mới nhất hiển thị cho session này.",
-    "refreshAuditLog": "Làm mới nhật ký kiểm tra",
-    "loadingAuditLog": "Đang tải nhật ký kiểm tra…",
-    "time": "Thời gian",
-    "actor": "Người thực hiện",
-    "dataplane": "Dataplane",
-    "dataplaneHealth": "Tình trạng dataplane",
-    "action": "Hành động",
-    "decision": "Quyết định",
-    "status": "Trạng thái",
-    "detail": "Chi tiết",
-    "controlPlaneLogin": "Đăng nhập Control Plane",
-    "username": "Tên đăng nhập",
-    "password": "Mật khẩu",
-    "signingIn": "Đang đăng nhập…",
-    "signIn": "Đăng nhập",
-    "globalControlPlane": "Global Control Plane",
-    "loadingDataplanes": "Đang tải dataplane…",
-    "noDataplanesAvailable": "Không có dataplane nào",
-    "healthUnavailable": "không rõ tình trạng",
-    "checkingHealth": "đang kiểm tra tình trạng",
-    "signOut": "Đăng xuất",
-    "controlPlanePages": "Các trang của control plane",
-    "pageUnavailable": "Trang này không khả dụng qua API của control plane.",
-    "actionUnavailable": "Thao tác này chưa khả dụng qua control plane.",
-    "selectADataplaneToOpenThisPage": "Chọn một dataplane để mở trang này.",
-    "checkingSession": "Đang kiểm tra session…",
-    "retry": "Thử lại",
-    "requestFailed": "Request thất bại.",
-    "noResults": "Không có kết quả.",
-    "notSet": "Chưa đặt",
-    "partialResultsTotalsDoNotCoverEveryDataplane": "Kết quả chưa đầy đủ. Tổng số không bao gồm tất cả dataplane.",
-    "unreachableLabel": "Không kết nối được:",
-    "truncatedLabel": "Bị cắt bớt:",
-    "loadingFleet": "Đang tải Fleet…",
-    "model": "Model",
-    "provider": "Nhà cung cấp",
-    "mode": "Chế độ",
-    "team": "Nhóm",
-    "members": "Thành viên",
-    "spend": "Chi tiêu",
-    "usageViews": "Chế độ xem mức dùng",
-    "startDate": "Ngày bắt đầu",
-    "endDate": "Ngày kết thúc",
-    "applyDates": "Áp dụng ngày",
-    "loadingUsage": "Đang tải mức dùng…",
-    "to": "đến",
-    "spendUsd": "Chi tiêu (USD)",
-    "requests": "Request",
-    "tokens": "Token",
-    "fleetTotal": "Tổng toàn Fleet",
-    "date": "Ngày",
-    "group": "Nhóm",
-    "dataplaneLabel": "Dataplane:",
-    "createKey": "Tạo key",
-    "copyThisKeyNowItWillNotBeShownAgain": "Hãy sao chép key này ngay. Key sẽ không được hiển thị lại.",
-    "dismissKey": "Đóng key",
-    "thisKey": "key này",
-    "keyAlias": "Alias của key",
-    "keyResource": "key",
-    "missingResourceId": "Dataplane không cung cấp mã định danh tài nguyên.",
-    "managementWriteUnavailable": "Thao tác này chưa khả dụng qua control plane.",
-    "providerModel": "Model của nhà cung cấp",
-    "saveKey": "Lưu key",
-    "theDataplaneDidNotProvideAKeyIdentifier": "Dataplane không cung cấp mã định danh key.",
-    "previous": "Trước",
-    "page": "Trang",
-    "of": "trên",
-    "next": "Tiếp",
-    "selectADataplaneToManageItsResourcesOrOpenAFleetView": "Chọn một dataplane để quản lý tài nguyên, hoặc mở chế độ xem Fleet.",
-    "loadingDashboard": "Đang tải dashboard…",
-    "theAdminUiIsDisabled": "Admin UI đã bị tắt."
-  },
   "lensControls": {
     "title": "Lens",
     "tracing": "Tracing",
@@ -589,244 +248,6 @@
     "numericDateTime": "{{val, numericdatetime}}"
   },
   "agents": {
-    "changes": {
-      "differences": "Nội dung sẽ thay đổi",
-      "previous": "Trước",
-      "noValue": "Không có giá trị",
-      "notSet": "Chưa đặt",
-      "proposedValue": "Đề xuất",
-      "destination": "Đích",
-      "destinationSame": "Không đổi: {{value}}",
-      "headers": "Tên header",
-      "protected": "Giá trị được bảo vệ",
-      "unchanged": "Không giá trị được bảo vệ nào thay đổi.",
-      "protection": {
-        "added": "Đã thêm",
-        "removed": "Đã gỡ",
-        "modified": "Đã thay đổi"
-      },
-      "loading": "Đang tải…",
-      "emptyQueue": "Không có thay đổi nào ở đây.",
-      "emptyHistory": "Agent này chưa có phiên bản nào được lưu.",
-      "emptyHint": "Các thay đổi được đề xuất sẽ hiển thị ở đây.",
-      "emptyHistoryHint": "Các phiên bản đã lưu của agent này sẽ hiển thị ở đây.",
-      "columns": {
-        "change": "Thay đổi",
-        "state": "Trạng thái",
-        "by": "Bởi",
-        "date": "Ngày"
-      },
-      "deletedAgent": "Agent đã xoá",
-      "version": "Phiên bản {{version}}",
-      "author": "{{author}}, {{time}}",
-      "more": "Xem thêm",
-      "reload": "Tải lại",
-      "retry": "Thử lại",
-      "checked": "Tôi đã kiểm tra, gửi lại",
-      "aSetting": "một trong các cài đặt",
-      "state": {
-        "proposed": "Chờ duyệt",
-        "rejected": "Bị từ chối",
-        "withdrawn": "Đã rút lại",
-        "deployed": "Đã áp dụng",
-        "live": "Đang chạy",
-        "wasLive": "Từng chạy"
-      },
-      "done": {
-        "approved": "Đã phê duyệt. Thay đổi đã có hiệu lực.",
-        "restored": "Đã khôi phục. Phiên bản này đang chạy."
-      },
-      "kind": {
-        "baseline": "Phiên bản ban đầu",
-        "admin_create": "Admin tạo",
-        "admin_edit": "Admin sửa",
-        "delete": "Đã xoá",
-        "rollback": "Đã khôi phục",
-        "proposal_create": "Agent mới",
-        "proposal_edit": "Sửa"
-      },
-      "refusal": {
-        "invalid_field": "Proxy không chấp nhận {{field}}. Hãy sửa rồi gửi lại.",
-        "forbidden_field": "Chỉ admin mới được thay đổi {{field}}. Hãy gỡ mục này rồi gửi lại.",
-        "invalid_body": "Proxy không đọc được request này. Tải lại trang rồi thử lại.",
-        "invalid_note": "Viết lý do không quá 2.000 ký tự.",
-        "invalid_page": "Danh sách này đã thay đổi. Hãy tải lại.",
-        "read_only_agent": "Agent này được thiết lập trong file cấu hình của proxy. Hãy nhờ người vận hành proxy sửa tại đó.",
-        "membership_required": "Chọn một nhóm đang hoạt động mà bạn là thành viên.",
-        "agent_not_allowed": "Nhóm hoặc key của bạn không được dùng agent này. Chọn agent khác, hoặc xin admin cấp quyền.",
-        "wrong_actor": "Chỉ tác giả mới được rút lại thay đổi, và chỉ admin khác mới được phê duyệt hoặc từ chối.",
-        "forbidden": "Tài khoản của bạn không thực hiện được thao tác này. Đăng nhập bằng tài khoản của chính bạn, hoặc nhờ admin.",
-        "not_found": "Mục này không còn nữa. Quay lại và chọn mục khác.",
-        "already_decided": "Thay đổi này đã có người quyết định. Tải lại để xem kết quả.",
-        "invalid_source": "Không thể khôi phục phiên bản đó. Chọn phiên bản khác.",
-        "name_conflict": "Đã có agent khác dùng tên này. Chọn tên khác.",
-        "retry_transaction": "Người khác đang lưu agent này. Đợi một lát rồi thử lại.",
-        "review_required": "Không thể đưa thay đổi này vào hoạt động ở dạng hiện tại. Hãy từ chối và cho tác giả biết lý do.",
-        "stale_version": "Agent đã thay đổi trong lúc đó. Tải lại rồi kiểm tra lại.",
-        "team_changed": "Quyền truy cập của nhóm đã thay đổi. Kiểm tra nhóm rồi thử lại.",
-        "unreadable_version": "Không đọc được một phiên bản đã lưu. Hãy nhờ người vận hành proxy kiểm tra khoá mã hoá.",
-        "config_too_large": "Nội dung quá lớn. Rút gọn xuống dưới 256 KiB rồi gửi lại.",
-        "history_key_unavailable": "Proxy không có khoá mã hoá cho các phiên bản đã lưu. Hãy nhờ người vận hành thiết lập.",
-        "access_unavailable": "Không kiểm tra được quyền truy cập. Thử lại sau giây lát.",
-        "membership_unavailable": "Không kiểm tra được tư cách thành viên nhóm. Thử lại sau giây lát.",
-        "store_unavailable": "Cơ sở dữ liệu không phản hồi nên nội dung này có thể đã lưu hoặc chưa. Hãy kiểm tra trước khi thử lại.",
-        "unanswered": "Không nhận được phản hồi nên nội dung này có thể đã lưu hoặc chưa. Hãy kiểm tra trước khi thử lại.",
-        "not_loaded": "Không thể tải mục này. Hãy thử lại.",
-        "restore_refused": "Không thể khôi phục phiên bản này ở dạng hiện tại. Chọn phiên bản khác, hoặc sửa agent.",
-        "signed_out": "Session đã kết thúc. Hãy đăng nhập lại.",
-        "failed": "Không thành công. Hãy thử lại."
-      },
-      "sending": "Đang gửi…",
-      "team": "Nhóm {{team}}",
-      "restored": "Đã khôi phục phiên bản {{version}}",
-      "decisionBy": "Người quyết định: {{actor}}",
-      "you": "Bạn",
-      "decidedByYou": "Bạn đã quyết định",
-      "decidedByAdmin": "Một admin đã quyết định",
-      "snapshot": "Toàn bộ cấu hình",
-      "yours": "Nội dung bạn đề xuất",
-      "noDiff": "Không đọc được thay đổi này nên chỉ có thể từ chối.",
-      "stale": "Agent đã thay đổi sau khi đề xuất này được viết nên không thể phê duyệt nữa.",
-      "gone": "Agent này đã bị xoá sau khi đề xuất này được viết.",
-      "selfReview": "Thay đổi của chính bạn phải do admin khác duyệt.",
-      "note": "Ghi chú cho tác giả (bắt buộc khi từ chối)",
-      "deploy": "Phê duyệt",
-      "reject": "Từ chối",
-      "withdraw": "Rút lại",
-      "queue": "Yêu cầu thay đổi",
-      "mine": "Thay đổi của tôi",
-      "queueHint": "Duyệt những gì thành viên muốn thay đổi.",
-      "mineHint": "Những gì bạn đã đề xuất và kết quả xử lý.",
-      "requests": "Yêu cầu",
-      "versions": "Phiên bản",
-      "show": "Hiển thị",
-      "all": "Tất cả",
-      "back": "Về danh sách",
-      "historyAgent": "Agent",
-      "pickAgent": "Chọn agent",
-      "restore": "Khôi phục phiên bản này",
-      "confirmRestore": "Khôi phục",
-      "cancel": "Huỷ",
-      "restoreHint": "Card và cài đặt model của phiên bản {{source}} sẽ chạy dưới dạng phiên bản mới. Key và header giữ nguyên như hiện tại. Phiên bản {{expected}} vẫn nằm trong lịch sử.",
-      "moved": "Agent đã thay đổi trong lúc bạn đang sửa. Nội dung bạn nhập vẫn được giữ. Hãy kiểm tra rồi gửi.",
-      "nowOnAgent": "Hiện trên agent: {{value}}",
-      "advanced": "Cài đặt khác",
-      "advancedHint": "Viết dưới dạng JSON. Giá trị ẩn không bao giờ hiển thị ở đây; chỉ nhập khi muốn thay thế.",
-      "emptyChange": "Hãy thay đổi nội dung để gửi.",
-      "invalid": "Kiểm tra trường: {{field}}.",
-      "fields": {
-        "name": "Tên",
-        "description": "Mô tả",
-        "url": "URL của agent",
-        "streaming": "Hỗ trợ streaming",
-        "model": "Model",
-        "cost": "Chi phí mỗi request (USD)",
-        "skills": "Kỹ năng",
-        "options": "Cài đặt model khác",
-        "headers": "Header gửi đi",
-        "forward": "Header chuyển tiếp",
-        "temperature": "Temperature"
-      },
-      "submit": "Gửi duyệt",
-      "propose": "Đề xuất thay đổi",
-      "proposeHint": "Admin sẽ duyệt trước khi có bất kỳ thay đổi nào.",
-      "revise": "Sửa và gửi lại",
-      "teamLabel": "Nhóm",
-      "selectTeam": "Chọn nhóm",
-      "agent": "Agent",
-      "create": "Agent mới",
-      "noTeams": "Bạn cần thuộc một nhóm để đề xuất thay đổi. Hãy nhờ admin thêm bạn.",
-      "cannotEdit": "Nhóm này không sửa được agent này. Chọn nhóm khác."
-    },
-    "discovery": {
-      "title": "Đã phát hiện",
-      "registered": "Đã đăng ký",
-      "search": "Tìm agent hoặc tài khoản",
-      "views": {
-        "all": "Tất cả",
-        "unmatched": "Chưa khớp",
-        "removed": "Đã gỡ"
-      },
-      "accounts": "Tài khoản",
-      "accountsFailed_other": "Tài khoản, {{count}} lỗi",
-      "sync": "Đồng bộ",
-      "syncAccount": "Đồng bộ {{name}}",
-      "pause": "Tạm dừng",
-      "resume": "Tiếp tục",
-      "scanning": "Đang quét",
-      "off": "Đang tắt quét",
-      "turnOn": "Bật",
-      "columns": {
-        "agent": "Agent",
-        "account": "Tài khoản",
-        "litellmAgent": "Agent LiteLLM",
-        "lastSeen": "Thấy lần cuối",
-        "actions": "Thao tác"
-      },
-      "noneFound": "Không tìm thấy",
-      "possible": "Có thể khớp",
-      "unchecked": "Không kiểm tra được",
-      "versioned": "{{name}} (phiên bản {{version}})",
-      "listSeparator": ", ",
-      "add": "Thêm",
-      "addAgent": "Thêm {{name}}",
-      "actionsFor": "Thao tác cho {{name}}",
-      "copyId": "Sao chép ID",
-      "copied": "Đã sao chép ID",
-      "openAgent": "Mở agent",
-      "ago": {
-        "now": "vừa xong",
-        "minutes": "{{count}} phút trước",
-        "hours": "{{count}} giờ trước",
-        "days": "{{count}} ngày trước"
-      },
-      "status": {
-        "synced": "Đã đồng bộ {{ago}}",
-        "syncing": "Đang đồng bộ",
-        "paused": "Tạm dừng",
-        "neverSynced": "Chưa đồng bộ",
-        "cancelled": "Đã huỷ đồng bộ",
-        "throttled": "Bị giới hạn tốc độ, thử lại lúc {{time}}",
-        "autoPaused": {
-          "limit": "Tạm dừng: quá nhiều agent",
-          "crash": "Tạm dừng: đồng bộ liên tục gặp sự cố"
-        }
-      },
-      "failure": {
-        "denied": "Bị từ chối truy cập",
-        "throttled": "Bị giới hạn tốc độ",
-        "timeout": "Đồng bộ quá thời gian chờ",
-        "invalid": "Không đọc được phản hồi từ cloud",
-        "scope": "Không tìm thấy tài khoản hoặc dự án",
-        "limit": "Quá nhiều agent",
-        "crash": "Đồng bộ bị sự cố",
-        "internal": "Lỗi gateway",
-        "transient": "Cloud không khả dụng"
-      },
-      "queued": "Sẽ đồng bộ lúc {{time}}",
-      "errors": {
-        "invalid_input": "Gateway đã từ chối request",
-        "scanning_stopped": "Đang tắt quét",
-        "source_inactive": "Tài khoản này đang tạm dừng",
-        "source_changed": "Tài khoản đã thay đổi. Hãy thử lại.",
-        "credential": "Không dùng được thông tin xác thực đã lưu",
-        "unknown_source": "Tài khoản này không còn tồn tại",
-        "inventory_changed": "Danh sách đã thay đổi. Hãy thử lại.",
-        "unavailable": "Không kết nối được tới gateway"
-      },
-      "revoked": "Bạn không còn quyền truy cập",
-      "empty": {
-        "noAccounts": "Chưa có tài khoản cloud nào",
-        "noAccountsHint": "Kết nối tài khoản bằng API.",
-        "docs": "Đọc tài liệu",
-        "noAgents": "Không tìm thấy agent nào",
-        "allMatched": "Mọi agent đều đã khớp",
-        "noRemoved": "Không có agent nào đã gỡ",
-        "noMatch": "Không có agent nào khớp",
-        "scanning": "Đang quét các tài khoản của bạn",
-        "scanFailed": "Không thể quét các tài khoản của bạn"
-      }
-    },
     "killSwitchConfig": {
       "authTypes": {
         "none": "Không có",
@@ -915,7 +336,6 @@
         "title": "Danh tính agent: Okta",
         "issuer": "Authorization server:",
         "clientId": "Client ID:",
-        "workloadPrincipalId": "ID của workload principal:",
         "requiredScopes": "Scope bắt buộc:",
         "anyScope": "Scope bất kỳ",
         "evidenceNote": "Bằng chứng gần đây lấy từ token Okta đã được kiểm chứng và khớp với liên kết này. Bằng chứng được lưu qua các lần khởi động lại và bị xoá khi liên kết thay đổi. Quyền công cụ và model được kiểm tra riêng."
@@ -984,6 +404,7 @@
         "issuer": {
           "label": "Authorization server Okta tin cậy",
           "required": "Chọn một authorization server tin cậy",
+          "autonomousRequiresCustom": "Chọn một authorization server tuỳ chỉnh để chạy tự động.",
           "placeholder": "Chọn authorization server tin cậy của gateway",
           "noneAvailable": "Thêm một Okta issuer tin cậy kèm audience, agent_identity_provider: okta và okta_org vào cài đặt JWT của gateway.",
           "description": "Chọn custom authorization server cho access token của agent. Org authorization server dùng cho việc đổi ID-JAG uỷ quyền."
@@ -1175,9 +596,7 @@
         "filteredTitle": "Không có agent nào khớp",
         "title": "Chưa có agent nào",
         "filteredDescription": "Điều chỉnh tìm kiếm để thấy thêm agent.",
-        "description": "Thêm một agent để đưa vào sử dụng trong tổ chức của bạn.",
-        "memberTitle": "Không có agent nào được liệt kê ở đây",
-        "memberDescription": "Để xem các agent mà nhóm của bạn thay đổi được, hãy chọn Đề xuất thay đổi."
+        "description": "Thêm một agent để đưa vào sử dụng trong tổ chức của bạn."
       },
       "loading": "Đang tải agent…",
       "searchPlaceholder": "Tìm agent theo tên, ID hoặc mô tả...",
@@ -1207,7 +626,6 @@
       }
     },
     "cardDiscovery": {
-      "controlPlaneUnavailable": "Không thể khám phá agent card qua control plane.",
       "errors": {
         "noAccessToken": "Không có access token",
         "fillConnectionDetails": "Trước tiên hãy điền thông tin kết nối của agent ở trên",
@@ -1258,8 +676,7 @@
       "toasts": {
         "loadFailed": "Không thể tải thông tin agent",
         "updated": "Đã cập nhật agent thành công",
-        "updateFailed": "Không thể cập nhật agent",
-        "updateFailedWithError": "Không thể cập nhật agent: {{error}}"
+        "updateFailed": "Không thể cập nhật agent"
       },
       "notFound": "Không tìm thấy agent",
       "backToList": "Về danh sách agent",
@@ -2434,217 +1851,13 @@
       }
     }
   },
-  "artifacts": {
-    "browse": {
-      "library": "Thư viện",
-      "explore": "Khám phá",
-      "manage": "Quản lý tất cả artifact",
-      "options": "Tuỳ chọn thư viện",
-      "exploreHint": "Duyệt các artifact được chia sẻ trên gateway của bạn.",
-      "shareFeedback": "Gửi góp ý",
-      "storageRecommendation": "Gateway này lưu nội dung artifact trong PostgreSQL. Chúng tôi khuyến nghị dùng object storage.",
-      "storageSetup": "Thiết lập S3 hoặc Azure Blob Storage",
-      "openGallery": "Mở bộ sưu tập",
-      "allLibrary": "Thư viện của tôi",
-      "shared": "Được chia sẻ với tôi",
-      "sharedDirect": "Được chia sẻ với bạn",
-      "via": "Qua {{team}}",
-      "search": "Tìm trong Khám phá",
-      "audience": "Được chia sẻ với mọi người trên gateway này.",
-      "open": "Mở artifact",
-      "searchExplore": "Tìm tiêu đề này trong Khám phá",
-      "adminOnly": "Chỉ admin gateway mới quản lý được tất cả artifact.",
-      "empty": "Chưa có gì trong Khám phá",
-      "emptyHint": "Artifact được chia sẻ với mọi người trên gateway này sẽ hiển thị ở đây.",
-      "noMatches": "Không có artifact phù hợp",
-      "previewUnavailable": "Không xem trước được"
-    },
-    "view": {
-      "title": "Artifacts",
-      "intro": "Các trang mà agent của bạn đã phát hành qua gateway. Bạn thấy artifact của mình và các artifact được chia sẻ với bạn (admin thấy tất cả).",
-      "loadMore": "Tải thêm",
-      "toasts": {
-        "shared": "Đã cập nhật chia sẻ cho {{name}}",
-        "shareFailed": "Không thể cập nhật chia sẻ: {{error}}",
-        "deleted": "Đã xoá {{name}}",
-        "deleteFailed": "Xoá thất bại: {{error}}",
-        "linkCopied": "Đã sao chép liên kết"
-      },
-      "deleteModal": {
-        "title": "Xoá artifact",
-        "message": "Trang và liên kết của nó sẽ ngừng hoạt động. Không thể hoàn tác thao tác này.",
-        "infoTitle": "Artifact",
-        "fields": {
-          "title": "Tiêu đề",
-          "artifactId": "ID artifact",
-          "owner": "Chủ sở hữu"
-        }
-      },
-      "off": {
-        "title": "Artifacts đang tắt trên gateway này",
-        "description": "Bật Artifacts cho tất cả người dùng và các MCP key hiện có trên gateway này. Bất kỳ ai dùng key chung đều có thể tạo và truy cập artifact với quyền của key đó.",
-        "askAdmin": "Admin gateway có thể bật Artifacts tại đây.",
-        "config": "Artifacts đã bị tắt trong cấu hình gateway.",
-        "enable": "Bật Artifacts"
-      },
-      "loadFailed": "Không thể tải artifact"
-    },
-    "visibility": {
-      "private": "Riêng tư",
-      "team": "Nhóm",
-      "org": "Tổ chức",
-      "everyone": "Mọi người trên gateway này",
-      "public": "Liên kết công khai"
-    },
-    "visibilityHelp": {
-      "private": "Chỉ bạn và những người bạn mời mới mở được.",
-      "team": "Thành viên trong nhóm của artifact mở được.",
-      "org": "Thành viên đã đăng nhập thuộc tổ chức của artifact và có liên kết sẽ mở được.",
-      "everyone": "Mọi người đã đăng nhập vào gateway này đều tìm được trong Khám phá và mở được.",
-      "public": "Bất kỳ ai có liên kết đều mở được mà không cần đăng nhập."
-    },
-    "table": {
-      "empty": {
-        "titleFiltered": "Không có artifact phù hợp",
-        "title": "Chưa có artifact nào",
-        "descriptionFiltered": "Không có tiêu đề artifact nào khớp với tìm kiếm.",
-        "description": "Các trang phát hành bằng công cụ MCP litellm_publish_artifact sẽ hiển thị ở đây."
-      },
-      "loading": "Đang tải artifact…",
-      "searchPlaceholder": "Tìm theo tiêu đề…",
-      "actions": {
-        "open": "Mở thao tác cho {{name}}",
-        "view": "Mở",
-        "copyLink": "Sao chép liên kết",
-        "share": "Chia sẻ",
-        "delete": "Xoá"
-      },
-      "columns": {
-        "title": "Tiêu đề",
-        "visibility": "Phạm vi hiển thị",
-        "owner": "Chủ sở hữu",
-        "updated": "Đã cập nhật",
-        "actions": "Thao tác"
-      }
-    },
-    "comments": {
-      "detach": "Bình luận trên cả trang",
-      "longBody": "Bình luận dài tối đa 4,000 ký tự.",
-      "tip": "Thảo luận về artifact này",
-      "hint": "Chọn một đoạn để bình luận, hoặc để lại ghi chú cho cả trang. Bạn có thể yêu cầu agent áp dụng góp ý.",
-      "htmlHint": "Để lại ghi chú cho cả trang, rồi yêu cầu agent áp dụng góp ý.",
-      "dismiss": "Đã hiểu",
-      "add": "Thêm bình luận",
-      "ask": "Yêu cầu agent áp dụng",
-      "copied": "Đã sao chép prompt. Hãy dán vào agent của bạn.",
-      "delete": "Xoá bình luận",
-      "removeThread": "Xoá bình luận này? Các trả lời vẫn được giữ lại.",
-      "removed": "Đã xoá bình luận",
-      "removeReply": "Xoá trả lời này?",
-      "confirm": "Xoá",
-      "tooLong": "Chọn tối đa 2,000 ký tự để bình luận một đoạn.",
-      "title": "Bình luận",
-      "comment": "Bình luận",
-      "reply": "Trả lời",
-      "resolve": "Giải quyết",
-      "reopen": "Mở lại",
-      "open": "Đang mở",
-      "resolved": "Đã giải quyết",
-      "write": "Thêm bình luận…",
-      "writeReply": "Viết trả lời…",
-      "close": "Đóng bình luận",
-      "deleted": "Người dùng đã bị xoá",
-      "stale": "Đoạn thuộc phiên bản trước",
-      "loading": "Đang tải bình luận…",
-      "error": "Không thể tải bình luận. Hãy thử lại.",
-      "empty": "Không có bình luận đang mở",
-      "saveError": "Không thể lưu thay đổi. Hãy thử lại.",
-      "unavailable": "Luồng này không còn khả dụng. Hãy sao chép câu trả lời của bạn hoặc huỷ.",
-      "noResolved": "Không có bình luận đã giải quyết"
-    },
-    "reader": {
-      "outline": "Dàn ý",
-      "linkSelection": "Liên kết đến vùng chọn",
-      "copied": "Đã sao chép liên kết đoạn",
-      "address": "Sao chép liên kết đoạn từ thanh địa chỉ.",
-      "stale": "Tài liệu đã thay đổi kể từ khi đoạn này được liên kết.",
-      "author": "Phát hành bởi {{owner}}"
-    },
-    "settings": {
-      "title": "Cài đặt artifact",
-      "description": "Các cài đặt này áp dụng trên toàn gateway khi người đọc đã đăng nhập mở artifact. Bản xem trước và artifact công khai luôn chặn truy cập ra ngoài.",
-      "data": "Dữ liệu bên ngoài",
-      "specificOrigins": "Origin HTTPS cụ thể",
-      "dataOrigins": "Origin dữ liệu",
-      "dataHint": "Nhập mỗi dòng một origin HTTPS (ví dụ: https://data.example.org). Mọi path trên origin đó đều được phép.",
-      "dataInvalid": "Nhập tối đa 100 origin HTTPS, không kèm path, ký tự đại diện hay thông tin xác thực.",
-      "dataHelp": "Script HTML có thể tự động gửi và nhận dữ liệu. Chỉ cho phép API tin cậy. Đọc phản hồi cần CORS. LiteLLM không cung cấp thông tin xác thực.",
-      "off": "Tắt",
-      "specific": "Domain cụ thể",
-      "any": "Mọi đích HTTPS",
-      "managed": "Quản lý bởi cấu hình",
-      "links": "Liên kết bên ngoài",
-      "images": "Hình ảnh bên ngoài",
-      "linksDomains": "Domain liên kết",
-      "imagesDomains": "Domain hình ảnh",
-      "linksHelp": "Người đọc xác nhận đích đến trước khi liên kết mở trong tab mới.",
-      "imagesHelp": "Hình ảnh tải tự động. Chỉ cho phép host tin cậy vì chúng có thể nhận thông tin lượt truy cập và dữ liệu từ artifact.",
-      "hint": "Nhập mỗi dòng một domain. Dùng example.org cho chính domain đó hoặc *.example.org chỉ cho các subdomain.",
-      "invalid": "Nhập tối đa 100 domain, không kèm protocol, path hay port. Dùng *.example.org cho subdomain.",
-      "saved": "Đã lưu cài đặt artifact",
-      "save": "Lưu thay đổi"
-    },
-    "viewer": {
-      "blocked": "Liên kết này nằm ngoài các đích HTTPS được phép.",
-      "confirmLink": "Mở liên kết ngoài?",
-      "leaving": "Kiểm tra đích đến trước khi mở trong tab mới.",
-      "openLink": "Mở liên kết",
-      "loading": "Đang tải artifact…",
-      "notice": "Được người dùng {{owner}} phát hành qua gateway này, không phải do chính gateway. Tuyệt đối không nhập mật khẩu hay API key trên trang này.",
-      "frameTitle": "Artifact: {{title}}",
-      "missingTitle": "Không thể mở artifact này",
-      "missingBody": "Artifact không tồn tại hoặc chưa được chia sẻ với bạn.",
-      "missingId": "Liên kết này không chứa artifact nào.",
-      "back": "Đến Artifacts"
-    },
-    "shareDialog": {
-      "title": "Chia sẻ {{name}}",
-      "description": "Chọn người được mở artifact này. Thay đổi áp dụng từ request tiếp theo.",
-      "visibility": "Phạm vi hiển thị",
-      "invite": "Mời người khác",
-      "invitePlaceholder": "Tìm theo email hoặc ID người dùng",
-      "inviteHelp": "Người dùng gateway mở được artifact này bất kể phạm vi hiển thị. Gỡ tất cả để thu hồi mọi lời mời.",
-      "inviteOff": "Admin đã tắt chia sẻ cho artifact này. Bạn có thể gỡ người, nhưng không thể mời thêm ai.",
-      "inviteEmpty": "Không có người dùng phù hợp",
-      "inviteLoading": "Đang tải người dùng…",
-      "inviteClear": "Gỡ tất cả lời mời",
-      "cancel": "Huỷ",
-      "save": "Lưu"
-    }
-  },
   "memory": {
-    "settings": {
-      "beta": "Tính năng bộ nhớ beta",
-      "enable": "Để bật tìm kiếm nội dung bộ nhớ và bộ nhớ cho agent, đặt beta_memory_features_enabled thành true trong litellm_settings rồi khởi động lại gateway. Để tìm kiếm ngữ nghĩa, đặt thêm memory_embedding_model.",
-      "feedback": "Gửi góp ý trên GitHub",
-      "title": "Cài đặt bộ nhớ",
-      "demo": "MCP client có thể ghi nhớ thông tin cá nhân, nhóm và tổ chức qua nhiều cuộc trò chuyện. Hãy thử nói “Hãy nhớ rằng tôi thích bản tóm tắt ngắn gọn.” Sau đó mở chat mới và hỏi “Tôi thích kiểu tóm tắt nào?”",
-      "facts": "Thông tin ghi nhớ và quyền",
-      "search": "Tìm kiếm",
-      "keyword": "Tìm theo từ khoá",
-      "semantic": "Tìm theo từ khoá và ngữ nghĩa",
-      "model": "Model embedding",
-      "vectors": "Lưu trữ vector",
-      "default": "Không bắt buộc có model embedding hay bucket S3.",
-      "guidance": "Để thêm tìm kiếm ngữ nghĩa, đặt memory_embedding_model trong litellm_settings. Vector được lưu trong PostgreSQL trừ khi bạn đặt memory_s3_vector_index thành bucket:index. Khởi động lại gateway sau khi thay đổi.",
-      "incomplete": "Index S3 cần có model embedding. Hiện tìm kiếm đang dùng từ khoá."
-    },
     "page": {
       "title": "Bộ nhớ"
     },
     "view": {
       "title": "Bộ nhớ",
-      "intro": "Quản lý các mục key-value từ <endpoint/>. Thông tin ghi nhớ qua MCP được tách riêng và theo quyền cá nhân, nhóm và tổ chức.",
+      "intro": "Xem những gì agent của bạn đã lưu tại <endpoint/>. Chỉ gồm các bộ nhớ mà người dùng / nhóm của bạn được xem (admin xem được tất cả).",
       "newMemory": "Bộ nhớ mới",
       "toasts": {
         "created": "Đã tạo {{name}}",
@@ -2775,41 +1988,6 @@
       "loadFailed": "Không thể làm mới các kỹ năng đã phát hành. Danh sách tải lần trước có thể đã cũ",
       "detailFailed": "Không thể tải chi tiết kỹ năng mới nhất. Hãy thử lại trước khi sửa"
     },
-    "autoRefresh": {
-      "title": "Tự động làm mới",
-      "description": "Định kỳ lấy lại mọi kỹ năng được nhập từ nguồn Git và phát hành phiên bản mới khi nguồn thay đổi. Nguồn cần access token sẽ bị bỏ qua và vẫn làm mới thủ công, trừ khi cấu hình proxy đặt token cho Git host đó trong general_settings.skill_hub_refresh_tokens.",
-      "intervalLabel": "Làm mới mỗi (giờ)",
-      "schedule": "Lên lịch",
-      "cancel": "Tắt",
-      "notScheduled": "Tự động làm mới đang tắt",
-      "scheduledEvery": "Làm mới mỗi {{hours}}h. Lần chạy trước: {{lastRun}}. Lần chạy tới: {{nextRun}}",
-      "lastResult": "Kết quả lần trước: {{refreshed}} đã làm mới, {{unchanged}} không đổi, {{skipped}} không được làm mới",
-      "never": "Chưa bao giờ",
-      "soon": "Trong vài phút tới",
-      "loadFailed": "Không thể tải lịch tự động làm mới",
-      "toasts": {
-        "scheduled": "Kỹ năng sẽ được làm mới từ nguồn mỗi {{hours}}h",
-        "cancelled": "Đã tắt tự động làm mới",
-        "failed": "Không thể cập nhật lịch tự động làm mới"
-      }
-    },
-    "refresh": {
-      "button": "Làm mới từ nguồn",
-      "title": "Làm mới kỹ năng từ nguồn",
-      "sourceLabel": "Nguồn đã lưu",
-      "refLabel": "Git ref (không bắt buộc)",
-      "refHint": "Để trống để lấy lại từ branch, tag hoặc commit đã lưu.",
-      "accessTokenLabel": "Access token (không bắt buộc)",
-      "accessTokenHint": "Chỉ cần với repository riêng tư. Chỉ dùng cho lần làm mới này và không bao giờ được lưu.",
-      "submit": "Làm mới",
-      "refreshing": "Đang làm mới…",
-      "toasts": {
-        "refreshed": "Đã làm mới \"{{name}}\" lên v{{version}}",
-        "upToDate": "Kỹ năng đã cập nhật theo nguồn",
-        "submitted": "Đã gửi bản làm mới để admin xét duyệt",
-        "failed": "Không thể làm mới kỹ năng từ nguồn"
-      }
-    },
     "table": {
       "empty": {
         "title": "Chưa đăng ký kỹ năng nào",
@@ -2879,8 +2057,6 @@
         "skill": "Khớp với tên trong SKILL.md. Nếu chọn cả đường dẫn, cả hai phải khớp. Xoá trường này để chỉ chọn theo đường dẫn.",
         "skillFromUrl": "URL skills.sh này cung cấp tên kỹ năng. Đổi URL để chọn kỹ năng khác.",
         "ref": "Với URL trình duyệt, nhập ref khớp với ref trong URL, kể cả dấu gạch chéo. Với URL clone, chọn branch, tag hoặc SHA commit 40 ký tự.",
-        "gitHost": "Chọn GitLab (mặc định cho URL tự host) hoặc GitHub Enterprise để LiteLLM tải file nén repository bằng đúng API.",
-        "accessToken": "Token chỉ đọc (không bắt buộc), chỉ dùng cho lần tải này. LiteLLM không bao giờ lưu, ghi log hay trả về token.",
         "sha256": "Mã băm SHA-256 (không bắt buộc) để xác minh tính toàn vẹn của file ZIP.",
         "name": "Mã định danh duy nhất theo dạng kebab-case (ví dụ: my-skill)",
         "domain": "Nhóm cấp cao nhất trong Skills Hub (ví dụ: Productivity)",
@@ -2915,7 +2091,7 @@
         "zipTooLarge": "File ZIP phải từ 10 MiB trở xuống",
         "urlRequired": "Vui lòng nhập URL repository hoặc file nén zip",
         "browserRefRequired": "Nhập đầy đủ Git ref từ URL này, kể cả dấu gạch chéo, để xác nhận đường dẫn trong repository bắt đầu từ đâu",
-        "importUrlInvalid": "Dùng URL HTTPS của GitHub, GitLab, Git tự host hoặc skills.sh. Kiểm tra ref và bỏ tham số truy vấn cùng fragment.",
+        "importUrlInvalid": "Dùng URL của repository GitHub công khai, URL tree hoặc SKILL.md, hoặc URL kỹ năng skills.sh. Kiểm tra ref và bỏ tham số truy vấn cùng fragment.",
         "subPathInvalid": "Thư mục con phải là đường dẫn tương đối như skills/my-skill (chữ cái, chữ số, dấu chấm, gạch ngang, gạch dưới)",
         "sha256Invalid": "SHA-256 phải là chuỗi hex 64 ký tự",
         "nameRequired": "Vui lòng nhập tên kỹ năng",
@@ -2954,8 +2130,6 @@
         "skill": "Bộ chọn kỹ năng (không bắt buộc)",
         "ref": "Git ref",
         "path": "Đường dẫn (không bắt buộc)",
-        "gitHost": "API của Git host",
-        "accessToken": "Access token (không bắt buộc)",
         "domain": "Lĩnh vực (không bắt buộc)",
         "namespace": "Namespace (không bắt buộc)",
         "keywords": "Tag (không bắt buộc)"
@@ -2967,12 +2141,8 @@
         "register": "Dùng nguồn bên ngoài",
         "import": "Lưu bản sao trong LiteLLM"
       },
-      "urlStorageHint": "Lưu bản sao đã cache trong LiteLLM từ GitHub, GitLab, server Git tự host hoặc skills.sh, hoặc để client cài từ repository hay file nén bên ngoài. Liên kết skills.sh bắt buộc lưu bản sao.",
-      "gitHosts": {
-        "gitlab": "GitLab",
-        "github": "GitHub Enterprise"
-      },
-      "importHint": "Lưu bản sao kỹ năng đã cache trong LiteLLM từ GitHub, GitLab, server Git tự host hoặc skills.sh để client tải trực tiếp từ LiteLLM. Dùng bộ chọn hoặc đường dẫn cho repository có nhiều kỹ năng. URL trình duyệt đã kèm revision; URL repository dùng HEAD trừ khi bạn đặt ref.",
+      "urlStorageHint": "Lưu nội dung GitHub công khai hoặc skills.sh trong LiteLLM, hoặc để client cài từ repository hay file nén bên ngoài. Liên kết skills.sh bắt buộc lưu bản sao.",
+      "importHint": "Lưu một kỹ năng dùng chung từ GitHub công khai hoặc skills.sh để tải và cài trên các agent được hỗ trợ. Dùng bộ chọn hoặc đường dẫn cho repository có nhiều kỹ năng. URL trình duyệt đã kèm revision; URL repository dùng HEAD trừ khi bạn đặt ref.",
       "registerHint": "Đăng ký repository Git, thư mục con hoặc file ZIP qua HTTPS để client cài đặt. LiteLLM chỉ lưu tham chiếu mà không tải nội dung.",
       "replaceHint": "Thay nguồn đã phát hành bằng tham chiếu này. Khi phát hành, thao tác này gỡ file nén đang được quản lý và descriptor portable hiện tại. Các phiên bản trước vẫn còn.",
       "registryName": "Tên registry",
@@ -2983,7 +2153,6 @@
       "saving": "Đang lưu..."
     },
     "scanning": {
-      "referenceHint": "Để quét kỹ năng này trước khi phát hành, hãy tải lên ZIP hoặc nhập bản sao từ GitHub hoặc skills.sh.",
       "title": "Quét bảo mật",
       "scan": "Quét mối đe doạ",
       "running": "Đang quét…",
@@ -3168,7 +2337,6 @@
         "public": "Công khai",
         "draft": "Bản nháp",
         "source": "Nguồn",
-        "importedFrom": "Nhập từ",
         "downloadZip": "Tải ZIP",
         "downloading": "Đang tải xuống…",
         "downloadFailed": "Không thể tải xuống kỹ năng. Hãy thử lại.",
@@ -3323,16 +2491,12 @@
         "budgetResetEvery": "Mỗi {{duration}}, lần tới",
         "budgetFallbacks": "Fallback ngân sách",
         "routerSettings": "Cài đặt router",
-        "modelAliases": "Alias model",
-        "noModelAliases": "Chưa cấu hình alias model nào",
         "tags": "Tag",
         "noTags": "Không có tag nào",
         "prompts": "Prompts",
         "noPrompts": "Không có prompt nào",
         "allowedRoutes": "Route được phép",
         "allRoutesAllowed": "Cho phép tất cả route",
-        "allowedIps": "IP được phép",
-        "allIpsAllowed": "Cho phép mọi IP",
         "allowedPassThroughRoutes": "Route pass-through được phép",
         "noPassThroughRoutes": "Chưa chỉ định route pass-through nào",
         "disableGlobalGuardrails": "Tắt guardrail toàn cục",
@@ -3398,16 +2562,12 @@
       "fields": {
         "keyAlias": "Alias của key",
         "models": "Model",
-        "modelAliases": "Alias model",
-        "modelAliasesHint": "Ánh xạ tên model tuỳ chỉnh tới một model nền. Request dùng key này có thể gọi alias thay cho tên model thật.",
         "modelsDisabled": "Trường model bị tắt đối với loại key này",
         "modelsPlaceholder": "Chọn model",
         "keyType": "Loại key",
         "allowedRoutes": "Route được phép",
         "allowedRoutesHint": "Danh sách route được phép cho key (phân tách bằng dấu phẩy). Có thể là route cụ thể (ví dụ '/chat/completions') hoặc mẫu route (ví dụ 'llm_api_routes', 'management_routes', '/keys/*'). Để trống để cho phép mọi route.",
         "allowedRoutesPlaceholder": "Nhập các route được phép (phân tách bằng dấu phẩy). Giá trị đặc biệt: llm_api_routes, management_routes. Ví dụ: llm_api_routes, /chat/completions, /keys/*. Để trống để cho phép mọi route",
-        "allowedIps": "IP được phép",
-        "allowedIpsPlaceholder": "IP hoặc CIDR, phân tách bằng dấu phẩy. Để trống để cho phép mọi IP",
         "maxBudget": "Ngân sách tối đa (USD)",
         "maxBudgetPlaceholder": "Nhập giá trị số",
         "softBudget": "Ngân sách mềm (USD)",
@@ -3666,8 +2826,7 @@
         "allAllowed": "Cho phép tất cả",
         "skills": "Kỹ năng",
         "skillsNote": "Được cấp trên key này. Quyền cấp từ nhóm truy cập không liệt kê ở đây.",
-        "serverTools_other": "{{name}}, {{count}} công cụ",
-        "serverNoTools": "{{name}}, không cho phép công cụ nào"
+        "serverTools_other": "{{name}}, {{count}} công cụ"
       },
       "guardrails": {
         "title": "Guardrail",
@@ -3847,8 +3006,7 @@
         "keyIdPlaceholder": "Nhập ID key…",
         "status": "Trạng thái",
         "statusPlaceholder": "Tất cả trạng thái"
-      },
-      "openKeyRowLabel": "Mở key {{name}}"
+      }
     }
   },
   "regenerateKeyModal": {
@@ -3943,10 +3101,6 @@
       "searching": "Đang tìm kiếm...",
       "createUser": "Tạo người dùng",
       "searchHelp": "Tìm người dùng theo email hoặc ID người dùng"
-    },
-    "sendInviteEmail": {
-      "label": "Gửi key cho chủ sở hữu qua email",
-      "tooltip": "Gửi key mới tới địa chỉ email của chủ sở hữu. Cần thiết lập thông báo qua email trên proxy và người dùng phải có email"
     },
     "agent": {
       "label": "Chọn agent",
@@ -4227,8 +3381,7 @@
         }
       },
       "maxSpend": "Ngân sách tối đa",
-      "addWindow": "+ Thêm khung ngân sách",
-      "incompleteError": "Nhập ngân sách tối đa cho mỗi khung ngân sách hoặc gỡ các dòng chưa điền đủ."
+      "addWindow": "+ Thêm khung ngân sách"
     },
     "endUserBudgetSelect": {
       "hint": "Ngân sách tái sử dụng, áp cho mọi khách hàng mới (người dùng cuối) mà key này tạo qua `user` hoặc x-litellm-end-user-id. Ghi đè max_end_user_budget_id trên toàn proxy; khách hàng đã có ngân sách riêng vẫn giữ ngân sách đó.",
@@ -4266,7 +3419,6 @@
       "allProxyServers": "Tất cả MCP server của proxy",
       "group": "Nhóm",
       "tools_other": "công cụ",
-      "noToolsAllowed": "0 công cụ (từ chối tất cả)",
       "toolset": "Bộ công cụ",
       "empty": "Chưa cấu hình MCP server, nhóm truy cập hay bộ công cụ nào"
     },
@@ -4541,8 +3693,7 @@
         "noModels": "Không có model",
         "blocked": "Đã chặn",
         "active": "Đang hoạt động"
-      },
-      "openProjectRowLabel": "Mở dự án {{name}}"
+      }
     },
     "detail": {
       "loading": "Đang tải",
@@ -4599,8 +3750,7 @@
         "created": "Ngày tạo",
         "lastActive": "Hoạt động gần nhất",
         "never": "Chưa bao giờ"
-      },
-      "openKeyRowLabel": "Mở key {{name}}"
+      }
     },
     "form": {
       "basicInformation": "Thông tin cơ bản",
@@ -5301,32 +4451,26 @@
     },
     "cacheLeakage": {
       "sortBy": "Sắp xếp theo {{label}}",
+      "subjects": {
+        "models": "Các model",
+        "keys": "Các key"
+      },
       "columns": {
         "model": "Model",
         "key": "Key",
         "uncachedTokens": {
-          "label": "Không cache / tổng đầu vào",
-          "info": "Số token đầu vào không cache trên tổng token đầu vào và tỷ lệ không cache (tổng đầu vào trừ đọc cache và ghi cache)."
-        },
-        "cacheReads": {
-          "label": "Đọc cache",
-          "info": "Token đầu vào được đọc từ cache của nhà cung cấp trong khoảng này."
-        },
-        "cacheWrites": {
-          "label": "Ghi cache",
-          "info": "Token đầu vào được ghi vào cache của nhà cung cấp trong khoảng này."
+          "label": "Token đầu vào không cache",
+          "info": "Số token đầu vào bạn đã gửi trong khoảng này mà không được đọc từ cache hay ghi vào cache"
         },
         "cacheHitRate": {
           "label": "Tỷ lệ cache hit",
-          "info": "Tỷ lệ token đầu vào đọc từ cache của nhà cung cấp trên tổng (đọc cache ÷ tổng token đầu vào). Ghi cache hiển thị riêng và không tính là hit."
+          "info": "Tỷ lệ token đầu vào được phục vụ từ cache"
         },
         "potentialSavings": {
-          "label": "Tiết kiệm tiềm năng ước tính",
-          "info": "Khoản tiết kiệm ước tính nếu phần đầu vào không cache này dùng prompt caching: số token đầu vào không cache nhân với mức lãi ròng hiện tại trên mỗi token đã cache của bạn (tiết kiệm cache thực tế, sau phụ phí ghi, ÷ token đọc và ghi cache). Hiển thị dấu gạch khi caching hiện không tiết kiệm được gì xét tổng thể."
+          "label": "Tiết kiệm tiềm năng",
+          "info": "Khoản bạn có thể tiết kiệm nếu phần đầu vào không cache này dùng prompt caching. Ước tính bằng số token đầu vào không cache nhân với mức lãi ròng hiện tại trên mỗi token đã cache (tiết kiệm cache thực tế, sau phụ phí ghi, ÷ token đọc và ghi cache). Để trống khi caching hiện không tiết kiệm được gì xét tổng thể."
         }
       },
-      "uncachedOfTotal": "{{uncached}} / {{total}}",
-      "uncachedShare": "({{percent}})",
       "nouns": {
         "model": "model",
         "key": "key",
@@ -5335,10 +4479,7 @@
       "keyLoadFailed": "Không thể tải mức dùng của key trong khoảng này.",
       "empty": "Không có mức dùng {{noun}} trong khoảng này.",
       "title": "Thất thoát cache theo {{dimension}}",
-      "descriptions": {
-        "key": "Tối đa 10 key có đầu vào không cache, lấy từ 20 key ứng viên đứng đầu theo đầu vào không đọc từ cache, xếp hạng theo tiết kiệm tiềm năng ước tính (hoặc theo đầu vào không cache khi caching xét tổng thể không có lãi ròng). Tỷ lệ cache hit là tỷ lệ token đầu vào đọc từ cache của nhà cung cấp, tách biệt với ghi cache; key toàn ghi cache và không có đầu vào không cache bị loại. Tiết kiệm tiềm năng là con số ước tính.",
-        "model": "10 model đứng đầu có đầu vào không cache, xếp hạng theo tiết kiệm tiềm năng ước tính (hoặc theo đầu vào không cache khi caching xét tổng thể không có lãi ròng). Tỷ lệ cache hit là tỷ lệ token đầu vào đọc từ cache của nhà cung cấp, tách biệt với ghi cache; model toàn ghi cache và không có đầu vào không cache bị loại. Tiết kiệm tiềm năng là con số ước tính."
-      },
+      "description": "{{subject}} gửi lượng lớn input không qua cache với tỷ lệ trúng cache thấp nhiều khả năng chưa dùng prompt caching. Mức tiết kiệm tiềm năng chỉ là ước tính: input không qua cache được tính theo mức mà lưu lượng qua cache của bạn tiết kiệm được trên mỗi token, sau khi trừ phụ phí ghi cache.",
       "tabs": {
         "byKey": "Theo virtual key",
         "byModel": "Theo model"
@@ -5373,15 +4514,11 @@
         "unattributed": "Bản ghi theo từng router chênh {{amount}} so với khoản tiết kiệm đã ghi, chẳng hạn do lịch sử có trước khi theo dõi theo từng router, nên không so sánh được với mức cơ sở",
         "actualSpend": {
           "label": "Chi tiêu auto-router thực tế",
-          "tooltip": "Chi tiêu định tuyến tự động trong khoảng, gồm chi phí phân loại, của router complexity và Switchyard. Không gồm router adaptive và quality. Mức cơ sở là chi tiêu của các request được so sánh cộng khoản tiết kiệm đã ghi."
+          "tooltip": "Chi tiêu định tuyến tự động trong khoảng, gồm chi phí phân loại, của router complexity. Không gồm router adaptive và quality. Mức cơ sở là chi tiêu này cộng khoản tiết kiệm đã ghi."
         },
         "llmSpend": "Chi tiêu LLM",
         "classificationCost": "Chi phí phân loại",
         "breakdownUnavailable": "Không có phân tích chi tiết vì một số mức dùng có trước khi theo dõi chi phí phân loại.",
-        "comparedSpend": {
-          "label": "Chi tiêu của request được so sánh",
-          "tooltip": "Request không có ước tính tiết kiệm được tính vào chi tiêu thực tế nhưng không tính vào so sánh. Mức cơ sở là chi tiêu này cộng khoản tiết kiệm đã ghi."
-        },
         "baselineSpend": "Chi tiêu cơ sở ước tính"
       },
       "caching": {
@@ -5407,7 +4544,7 @@
         "loading": "Đang tải mức dùng auto-router...",
         "forbidden": "Chỉ vai trò admin proxy mới xem được mức dùng auto-router",
         "unavailable": "Hiện chưa lấy được mức dùng auto-router",
-        "savingsNote": "Tiết kiệm và chi tiêu tính trên request trong các ngày UTC đã chọn. Chi tiêu thực tế gồm mọi request của router complexity và Switchyard, kể cả chi phí phân loại LLM. Mức cơ sở là chi tiêu của các request được so sánh cộng khoản tiết kiệm đã ghi, nên tiết kiệm có thể bằng 0 hoặc âm.",
+        "savingsNote": "Tiết kiệm và chi tiêu tính trên request trong các ngày UTC đã chọn. Chi tiêu thực tế gồm mọi request của router complexity, kể cả chi phí phân loại LLM. Mức cơ sở là chi tiêu thực tế cộng khoản tiết kiệm đã ghi, nên tiết kiệm có thể bằng 0 hoặc âm.",
         "sessionNote": "Số liệu phiên gồm mọi phiên giao với khoảng thời gian, kể cả các lượt nằm ngoài khoảng."
       },
       "metrics": {
@@ -5616,8 +4753,7 @@
       },
       "loading": "Đang tải các lượt chạy workflow…",
       "empty": "Chưa có lượt chạy workflow nào",
-      "searchPlaceholder": "Tìm lượt chạy…",
-      "openRunRowLabel": "Mở lượt chạy workflow {{id}}"
+      "searchPlaceholder": "Tìm lượt chạy…"
     },
     "filters": {
       "title": "Bộ lọc",
@@ -6619,11 +5755,6 @@
           "description": "Ẩn Aria khỏi thanh điều hướng, Mức dùng và không gian làm việc của nó với mọi người dùng, kể cả admin. Các dashboard đang mở kiểm tra thay đổi mỗi 30 giây.",
           "managedByConfig": "Được quản lý bởi cấu hình triển khai."
         },
-        "disableBlogPosts": {
-          "label": "Ẩn bài blog với mọi người",
-          "description": "Ẩn thẻ What's new, bảng tin Updates và link Blog trên thanh điều hướng với mọi người dùng, kể cả admin.",
-          "managedByConfig": "Được quản lý bởi cấu hình triển khai."
-        },
         "disableModelAdd": {
           "label": "Tắt thêm model cho người dùng nội bộ"
         },
@@ -6632,9 +5763,6 @@
         },
         "requireAuthForPublicAIHub": {
           "label": "Yêu cầu xác thực cho AI Hub công khai"
-        },
-        "showAgentsAndMcpOnPublicAIHub": {
-          "label": "Hiện Agent Hub và MCP Hub trên AI Hub công khai"
         },
         "forwardClientHeaders": {
           "label": "Chuyển tiếp header của client đến LLM API",
@@ -6653,11 +5781,6 @@
           "ariaLabel": "Bật trang Chat",
           "label": "Bật trang Chat (trang sẽ làm mới)",
           "description": "Nếu bật, trang Chat sẽ hiện trên sidebar, cho phép người dùng chat với LLM và kết nối thông tin xác thực MCP server của riêng họ qua OAuth."
-        },
-        "enableNewChat": {
-          "ariaLabel": "Dùng Chat mới",
-          "label": "Dùng Chat mới",
-          "description": "Mục Chat trong bộ chuyển không gian làm việc sẽ mở Chat mới độc lập, các cuộc trò chuyện được lưu trên gateway. Khi tắt, nó mở trang Chat hiện có."
         },
         "enableMoyai": {
           "ariaLabel": "Bật Moyai",
@@ -6684,12 +5807,6 @@
         "disableCustomApiKeys": {
           "label": "Tắt giá trị virtual key tuỳ chỉnh",
           "description": "Nếu bật, người dùng không được tự đặt giá trị key. Mọi key phải được tạo tự động."
-        },
-        "uiThemeImageUploads": {
-          "label": "Cho phép tải ảnh lên cho giao diện UI",
-          "description": "Cho phép admin proxy tải lên logo, logo chế độ tối và favicon của giao diện UI thay vì trỏ đến URL có sẵn. File tải lên được lưu trong S3 bucket đã cấu hình cho log.",
-          "unavailable": "Chưa cấu hình ghi log vào S3 nên chưa thể tải lên.",
-          "managedByConfig": "Được quản lý bởi cấu hình triển khai."
         }
       },
       "moyai": {
@@ -6706,7 +5823,7 @@
       "selectedCount_other": "Đã chọn {{count}} trang",
       "notSet": "Chưa đặt (hiện mọi trang)",
       "defaultHint": "Mặc định, người dùng nội bộ thấy mọi trang. Chọn trang cụ thể để giới hạn hiển thị.",
-      "adminOnlyNote": "Lưu ý: Ở đây chỉ liệt kê các trang mà cài đặt này có thể hiện hoặc ẩn với người dùng không phải admin. Tổ chức và Người dùng nội bộ chỉ hiện với admin tổ chức. Các trang khác chỉ dành cho admin không được liệt kê vì cài đặt này không thể làm chúng hiển thị.",
+      "adminOnlyNote": "Lưu ý: Ở đây chỉ hiện các trang mà vai trò người dùng nội bộ truy cập được. Các trang chỉ dành cho admin không được liệt kê vì cài đặt này không thể làm chúng hiển thị với người dùng nội bộ.",
       "configure": "Cấu hình hiển thị trang",
       "save": "Lưu cài đặt hiển thị trang",
       "reset": "Đặt lại mặc định (mọi trang)"
@@ -7487,10 +6604,8 @@
       "description": "Các cài đặt này áp dụng cho mọi người dùng gateway này.",
       "deprecations": "Model ngừng hỗ trợ",
       "deprecationsDescription": "Hiện cảnh báo ngừng hoạt động và gửi lời nhắc qua email và Slack đã cấu hình.",
-      "promptCache": "Cảnh báo prompt cache",
-      "promptCacheDescription": "Cảnh báo khi một bản triển khai Anthropic ngừng đọc hoặc ghi prompt cache mà trước đó đã dùng. Cần Redis và có thể mất một phút để áp dụng.",
       "adminOnly": "Chỉ admin gateway mới có thể thay đổi các cài đặt này.",
-      "notifications": "Đăng ký nhận All, Service hoặc Spend Alerts trong cài đặt Slack, hoặc Performance Alerts trong cài đặt email, để nhận tóm tắt hằng ngày về các phát hiện mới. Bản tóm tắt qua email được gửi cho admin gateway.",
+      "notifications": "Đăng ký nhận Cảnh báo hiệu năng trong cài đặt email hoặc Slack để nhận tóm tắt hằng ngày về các phát hiện mới. Bản tóm tắt qua email được gửi cho admin gateway.",
       "connections": "Quản lý kết nối email và Slack",
       "freeNote": "Cảnh báo model ngừng hỗ trợ không giới hạn. Giám sát hiệu năng có 5 cảnh báo miễn phí, sau đó yêu cầu Enterprise.",
       "enterpriseNote": "Không giới hạn cảnh báo model ngừng hỗ trợ và hiệu năng với Enterprise.",
@@ -7943,7 +7058,6 @@
       "empty": {
         "models": "Chưa có model nào được gán cho nhóm này",
         "mcpServers": "Chưa có MCP server nào được gán cho nhóm này",
-        "mcpServersBlocked": "Mọi MCP server mà nhóm này cấp đã bị xoá, nên nhóm không cấp server nào cho đến khi bạn thêm",
         "agents": "Chưa có agent nào được gán cho nhóm này",
         "skills": "Chưa có kỹ năng nào được gán cho nhóm này",
         "vectorStores": "Chưa có vector store nào được gán cho nhóm này"
@@ -8035,8 +7149,6 @@
       },
       "labels": {
         "llmExceptions": "Ngoại lệ LLM",
-        "agentChangeProposed": "Có đề xuất thay đổi agent",
-        "agentChangeDecided": "Đã quyết định thay đổi agent",
         "llmTooSlow": "Phản hồi LLM quá chậm",
         "llmRequestsHanging": "Request LLM bị treo",
         "budgetAlerts": "Cảnh báo ngân sách (API key, người dùng)",
@@ -8047,15 +7159,11 @@
         "outageAlerts": "Cảnh báo sự cố gián đoạn",
         "regionOutageAlerts": "Cảnh báo sự cố theo khu vực",
         "modelDeprecationWarnings": "Cảnh báo model ngừng hỗ trợ",
-        "performanceAlerts": "Tất cả cảnh báo (tóm tắt hằng ngày về cảnh báo dịch vụ và chi tiêu)",
-        "serviceAlerts": "Cảnh báo dịch vụ (tóm tắt hằng ngày về lưu lượng tăng đột biến, request thất bại và phản hồi chậm hơn)",
-        "spendAlerts": "Cảnh báo chi tiêu (tóm tắt hằng ngày về chi tiêu tăng đột biến và trượt prompt cache)"
+        "performanceAlerts": "Cảnh báo hiệu năng"
       },
       "enterpriseFeature": "✨ Tính năng Enterprise",
       "saveChanges": "Lưu thay đổi",
       "testAlerts": "Gửi cảnh báo thử",
-      "loadFailed": "Không thể tải cài đặt cảnh báo đã lưu, nên việc lưu bị tắt cho đến khi tải được",
-      "retryLoad": "Thử lại",
       "toasts": {
         "saved": "Đã cập nhật cảnh báo thành công",
         "testTriggered": "Đã kích hoạt cảnh báo thử. Đã gửi request thử đến slack - kiểm tra log/cảnh báo trên slack để xác nhận"
@@ -8197,7 +7305,6 @@
       "storage": {
         "inDb": "Trong DB",
         "inConfig": "Trong config",
-        "default": "Mặc định",
         "notSet": "Chưa đặt"
       },
       "resetField": "Đặt lại {{field}}",
@@ -8828,8 +7935,7 @@
         "noMatchTitle": "Không có model phù hợp",
         "noMatchBody": "Điều chỉnh tìm kiếm hoặc bộ lọc để xem thêm model.",
         "emptyTitle": "Không có model nào",
-        "emptyBody": "Các model được admin proxy công khai sẽ hiện ở đây.",
-        "openRowLabel": "Mở model {{name}}"
+        "emptyBody": "Các model được admin proxy công khai sẽ hiện ở đây."
       },
       "agents": {
         "title": "Agent hiện có",
@@ -8841,8 +7947,7 @@
         "loading": "Đang tải agent…",
         "noMatchTitle": "Không có agent nào khớp",
         "noMatchBody": "Điều chỉnh tìm kiếm hoặc bộ lọc kỹ năng để xem thêm agent.",
-        "showing": "Đang hiện {{shown}}/{{total}} agent",
-        "openRowLabel": "Mở agent {{name}}"
+        "showing": "Đang hiện {{shown}}/{{total}} agent"
       },
       "mcp": {
         "title": "MCP server hiện có",
@@ -8854,8 +7959,7 @@
         "loading": "Đang tải MCP server…",
         "noMatchTitle": "Không có MCP server phù hợp",
         "noMatchBody": "Điều chỉnh tìm kiếm hoặc bộ lọc transport để xem thêm server.",
-        "showing": "Đang hiện {{shown}}/{{total}} MCP server",
-        "openRowLabel": "Mở MCP server {{name}}"
+        "showing": "Đang hiện {{shown}}/{{total}} MCP server"
       },
       "modelDialog": {
         "fallbackTitle": "Chi tiết model",
@@ -9255,8 +8359,10 @@
       "step1Title": "Chọn MCP server cho Hub",
       "selectAll": "Chọn tất cả",
       "description": "Chọn danh sách đầy đủ các MCP server cần công khai trên public hub. Bỏ chọn một server để gỡ khỏi danh sách, hoặc bỏ chọn tất cả để xoá trống. Quyền xác thực và truy cập vẫn được áp dụng",
+      "legacyNote": "Chế độ cũ cũng liệt kê các server đã bật truy cập từ IP công khai. Đặt public_mcp_hub_strict_whitelist thành true trong cấu hình để chỉ dùng danh sách công bố",
       "noServers": "Không có MCP server nào.",
       "publishServer": "Công khai {{name}}",
+      "listedLegacy": "Được liệt kê bởi chế độ cũ",
       "listed": "Đã niêm yết",
       "statusUnknown": "không rõ",
       "moreTools": "+{{extra}} nữa",
@@ -9267,7 +8373,7 @@
       "publicWarning": "Bất kỳ ai mở được <code>/ui/model_hub_table</code> đều có thể thấy các server đã công khai. Server ID được công khai rõ ràng cũng cho phép request từ IP công cộng. Quyền xác thực và truy cập vẫn được áp dụng",
       "publicationList": "MCP server trong danh sách công khai:",
       "noPublished": "Không có server nào được công khai rõ ràng",
-      "savingSummary_other": "Lưu sẽ thay danh sách công khai bằng <strong>{{count}}</strong> MCP server",
+      "savingSummary_other": "Lưu sẽ thay danh sách công khai bằng <strong>{{count}}</strong> MCP server. Chế độ cũ vẫn có thể liệt kê các server đã bật truy cập từ IP công khai",
       "noMetadata": "Proxy này không cung cấp trạng thái công khai rõ ràng cho từng MCP server. Hãy cập nhật proxy để quản lý hiển thị tại đây, hoặc sửa litellm_settings.public_mcp_servers trong cấu hình hiện có",
       "loadingSettings": "Đang tải cài đặt công khai",
       "cancel": "Huỷ",
@@ -9335,8 +8441,6 @@
       "perMillion": "/M",
       "modelsDescription": "Tìm giá, ngữ cảnh và khả năng.",
       "skillsDescription": "Khám phá các kỹ năng tái sử dụng cho agent của bạn.",
-      "agentsDescription": "Tìm agent bạn có thể gọi qua gateway này.",
-      "mcpDescription": "Tìm MCP server bạn có thể kết nối qua gateway này.",
       "filters": "Bộ lọc",
       "clearFilters": "Xoá bộ lọc",
       "provider": "Nhà cung cấp",
@@ -9369,13 +8473,7 @@
       "searchSkills": "Tìm kỹ năng",
       "clearAll": "Xoá tất cả",
       "loadingSkills": "Đang tải kỹ năng…",
-      "skillCount_other": "{{count}} kỹ năng",
-      "agent": "Agent",
-      "mcpServer": "MCP server",
-      "allSkillTags": "Tất cả tag kỹ năng",
-      "allTransports": "Tất cả transport",
-      "agentCount_other": "{{count}} agent",
-      "mcpServerCount_other": "{{count}} MCP server"
+      "skillCount_other": "{{count}} kỹ năng"
     },
     "modelHubPage": {
       "loading": "Đang tải..."
@@ -9609,7 +8707,6 @@
       "connect": "Kết nối client"
     },
     "resourcePane": {
-      "ambiguous": "Có nhiều mục cùng tên “{{name}}”. Đóng hộp thoại này và chọn một mục trong danh sách.",
       "search": "Tìm {{noun}}"
     },
     "agentsPane": {
@@ -9654,7 +8751,6 @@
         "agents": "Agent",
         "workflowRuns": "Lượt chạy workflow",
         "memory": "Bộ nhớ",
-        "artifacts": "Artifacts",
         "mcpServers": "MCP server",
         "skills": "Skills Hub",
         "guardrails": "Guardrail",
@@ -9683,12 +8779,10 @@
         "routerSettings": "Cài đặt router",
         "loggingAndAlerts": "Ghi log và cảnh báo",
         "adminSettings": "Cài đặt admin",
-        "lensSettings": "Cài đặt Lens",
         "costTracking": "Theo dõi chi phí",
         "uiTheme": "Giao diện UI",
         "telemetry": "Telemetry",
-        "customers": "$t(customerPortal.entities.organizations)",
-        "spendInsights": "Phân tích chi tiêu"
+        "customers": "$t(customerPortal.entities.organizations)"
       },
       "homeLink": "Trang chủ LiteLLM"
     },
@@ -9702,7 +8796,6 @@
       "workflows": "Theo dõi và xem lịch sử lượt chạy workflow bền vững",
       "mcpServers": "Cấu hình Model Context Protocol server",
       "memory": "Xem và quản lý các mục memory của agent được lưu dưới /v1/memory",
-      "artifacts": "Duyệt và chia sẻ các trang mà agent của bạn đã xuất bản qua gateway",
       "guardrails": "Thiết lập kiểm duyệt nội dung và guardrail an toàn",
       "policies": "Định nghĩa chính sách kiểm soát truy cập và sử dụng",
       "searchTools": "Cấu hình công cụ tìm kiếm và truy xuất RAG",
@@ -9713,7 +8806,6 @@
       "costOptimization": "Theo dõi và cấu hình các tính năng tiết kiệm chi phí: nén prompt, caching và auto routing",
       "logs": "Truy cập log request và phản hồi",
       "lens": "Xem lại hoạt động của agent và điều tra các mẫu hành vi kèm bằng chứng",
-      "lensSettings": "Chọn request của ai xuất hiện trong Lens và chúng bao gồm những gì",
       "guardrailsMonitor": "Giám sát hiệu năng guardrail và xem log",
       "users": "Quản lý tài khoản và quyền của người dùng nội bộ",
       "teams": "Tạo và quản lý nhóm để kiểm soát truy cập",
@@ -10187,8 +9279,7 @@
         "updated": "Đã cập nhật cài đặt giao diện thành công!",
         "updateFailed": "Không thể cập nhật cài đặt giao diện",
         "reset": "Đã đặt lại cài đặt giao diện về mặc định!",
-        "resetFailed": "Không thể đặt lại cài đặt giao diện",
-        "uploaded": "Đã tải ảnh lên. Lưu thay đổi để áp dụng."
+        "resetFailed": "Không thể đặt lại cài đặt giao diện"
       },
       "title": "Giao diện UI",
       "description": "Tuỳ chỉnh admin dashboard LiteLLM bằng logo và favicon riêng.",
@@ -10205,14 +9296,7 @@
         "hint": "Nhập URL favicon tuỳ chỉnh (.ico, .png hoặc .svg) hoặc để trống để dùng mặc định"
       },
       "saveButton": "Lưu thay đổi",
-      "resetButton": "Đặt lại mặc định",
-      "upload": {
-        "button": "Tải ảnh lên",
-        "uploaded": "Ảnh đã tải lên",
-        "remove": "Gỡ",
-        "fileInputLabel": "Tải ảnh lên cho {{field}}",
-        "hint": "Bạn cũng có thể tải lên tệp PNG, JPEG, GIF, WEBP hoặc ICO tối đa 1 MB."
-      }
+      "resetButton": "Đặt lại mặc định"
     }
   },
   "ui": {
@@ -10870,13 +9954,8 @@
       }
     },
     "mcpConnectPicker": {
-      "accessDenied": "Bạn không có quyền truy cập các công cụ này. Hãy hỏi admin gateway.",
-      "retry": "Thử lại",
-      "toolsUnavailable": "Không thể tải các công cụ này. Hãy thử lại.",
-      "unreachable": "Gateway không kết nối được tới {{serverName}} để tải công cụ. Hãy thử lại.",
-      "noTools": "Tích hợp này không có công cụ nào dành cho bạn.",
-      "loadFailed": "Không thể tải tích hợp.",
-      "noServers": "Không có tích hợp nào dành cho bạn."
+      "toolsUnavailable": "Không thể tải công cụ của {{serverName}}. Server này sẽ không được dùng cho tin nhắn này.",
+      "noServers": "Chưa cấu hình MCP server nào"
     },
     "mcpAppsPanel": {
       "connect": "Kết nối",
@@ -12119,7 +11198,6 @@
         "percentYes": "{{percentage}}% có",
         "yes": "Có",
         "selectedChoice": "Lựa chọn được chọn",
-        "selectedChoices": "Các lựa chọn được chọn",
         "confidence": "Độ tin cậy {{percentage}}%",
         "score": "Điểm",
         "refused": "Model từ chối trả lời",
@@ -12799,12 +11877,6 @@
         },
         "reco": {
           "description": "Bảo mật AI agent của Reco. Kiểm tra mọi prompt theo chính sách Reco của bạn trước khi gọi model, chặn prompt injection và rò rỉ dữ liệu nhạy cảm."
-        },
-        "crowdstrikeAidr": {
-          "description": "CrowdStrike AIDR quét prompt và phản hồi để tìm rủi ro bảo mật AI và áp dụng chính sách cấu hình trong CrowdStrike."
-        },
-        "realmlabs": {
-          "description": "RealmGuard kiểm tra mọi prompt và câu trả lời theo chính sách Realm Labs của bạn, rồi chặn hoặc che những gì không được phép."
         }
       },
       "subcategories": {
@@ -13777,7 +12849,7 @@
       },
       "categoryConfiguration": {
         "title": "Chủ đề bị chặn",
-        "subtitle": "Chọn chủ đề cần chặn. Chủ đề khớp theo danh sách từ khoá và cụm từ, không theo ngữ nghĩa, nên câu diễn đạt lại và bản dịch có thể lọt qua",
+        "subtitle": "Chọn chủ đề cần chặn bằng phân tích từ khoá và ngữ nghĩa",
         "placeholder": "Chọn danh mục nội dung",
         "noMatches": "Không có danh mục phù hợp",
         "add": "Thêm",
@@ -13892,8 +12964,7 @@
         "formula": "guardrail + guardrail + … = chi phí guardrail",
         "explanation": "Chi phí của mỗi guardrail là số đơn vị của từng bộ đếm × giá mỗi đơn vị của bộ đếm đó trong bảng chi phí. Mở một guardrail để xem phép tính theo từng bộ đếm."
       },
-      "unpricedTooltip": "{{summary}}: các đơn vị này chưa có giá nên không được tính vào chi phí",
-      "openGuardrailRowLabel": "Mở guardrail {{name}}"
+      "unpricedTooltip": "{{summary}}: các đơn vị này chưa có giá nên không được tính vào chi phí"
     },
     "detail": {
       "loading": "Đang tải",
@@ -13910,7 +12981,7 @@
         "blockedCount": "{{value}} bị chặn",
         "avgLatency": "Độ trễ thêm TB",
         "latencyValue": "{{value}}ms",
-        "perRequest": "Mỗi lần chạy (TB)",
+        "perRequest": "Mỗi request (TB)",
         "noData": "Không có dữ liệu"
       }
     },
@@ -14092,10 +13163,6 @@
     },
     "connectionStatus": {
       "title": "Trạng thái kết nối",
-      "signInAfterSave": {
-        "title": "Không thể tải công cụ trước khi lưu server",
-        "description": "Lưu server, nhờ admin proxy cấp quyền truy cập cho bạn, rồi mở server và chọn Authorize ở tab MCP Tools."
-      },
       "incomplete": {
         "title": "Điền các trường bắt buộc để kiểm tra kết nối",
         "description": "Điền URL, Transport và Xác thực để kiểm tra kết nối MCP server"
@@ -14128,10 +13195,7 @@
     "logoSelector": {
       "label": "Logo",
       "tooltipLabel": "Giới thiệu về logo",
-      "tooltip": "Chọn logo, tải lên ảnh PNG, JPEG hoặc WebP tối đa 2 MB, hoặc dán URL ảnh. Logo hiển thị trên trang admin và trang chat.",
-      "upload": "Tải ảnh lên",
-      "uploaded": "Ảnh đã tải lên",
-      "uploadError": "Không thể tải ảnh này. Chọn ảnh PNG, JPEG hoặc WebP tối đa 2 MB.",
+      "tooltip": "Chọn một logo có sẵn hoặc dán URL của ảnh bất kỳ. Logo hiển thị trên trang admin và trang chat.",
       "selectedLabel": "Đã chọn",
       "customUrlPlaceholder": "Hoặc dán URL logo tuỳ chỉnh..."
     },
@@ -14197,7 +13261,6 @@
         "oauthAuthorized": "Uỷ quyền OAuth thành công! Vui lòng nhấn 'Tạo MCP server' để lưu cấu hình.",
         "created": "Đã tạo MCP server thành công",
         "submittedForReview": "Đã gửi MCP server để admin duyệt",
-        "askProxyAdmin": "Thử tên khác hoặc nhờ admin proxy thêm server này.",
         "submittedForReviewDescription": "Sau khi admin phê duyệt, server sẽ xuất hiện trong danh sách MCP server của bạn.",
         "createFailed": "Lỗi khi tạo MCP server: {{reason}}",
         "submitFailed": "Lỗi khi gửi MCP server: {{reason}}"
@@ -14261,10 +13324,7 @@
       }
     },
     "serverEdit": {
-      "roleNotice": "Vai trò của bạn cho phép thay đổi một số cài đặt này. Các cài đặt còn lại chỉ đọc.",
       "toasts": {
-        "conflict": "Ai đó đã thay đổi một cài đặt bạn đang sửa. Mở lại server để xem cài đặt mới nhất trước khi lưu.",
-        "noChanges": "Không có gì để lưu",
         "browserTokenHeld": "Token được giữ cho session trình duyệt này. Giờ bạn có thể tải và cấu hình công cụ; token không được lưu vào LiteLLM.",
         "oauthAuthorized": "Uỷ quyền OAuth thành công! Vui lòng nhấn 'Cập nhật MCP server' để lưu thông tin xác thực.",
         "persistTokenFailed": "Đã cập nhật MCP server nhưng không thể lưu token OAuth",
@@ -14273,7 +13333,6 @@
         "updateFailed": "Không thể cập nhật MCP server",
         "updateFailedWithReason": "Không thể cập nhật MCP server: {{reason}}"
       },
-      "authorizeElsewhere": "Người xem được toàn bộ server có thể uỷ quyền cho nó.",
       "tools": {
         "incompleteSettings": "Điền đầy đủ cài đặt URL, xác thực và header để tải công cụ.",
         "loadFailed": "Không thể tải công cụ",
@@ -14704,7 +13763,6 @@
       "description": "Bất kỳ ai truy cập được gateway đều có thể gọi server này mà không cần key LiteLLM. Header Authorization của bên gọi được chuyển tiếp nguyên văn tới upstream, giới hạn tốc độ theo key, theo nhóm và theo dõi chi tiêu không áp dụng, và upstream chịu hoàn toàn trách nhiệm xác thực bên gọi. Hãy chọn OAuth Delegate nếu bên gọi vẫn cần xác thực với LiteLLM."
     },
     "servers": {
-      "permissionsUnavailable": "Không thể tải quyền của bạn. Có thể thiếu một số thao tác mà vai trò của bạn cho phép. Tải lại trang để thử lại.",
       "sort": {
         "label": "Sắp xếp",
         "options": {
@@ -14760,8 +13818,7 @@
         "toolSearch": "Tìm công cụ",
         "networkSettings": "Cài đặt mạng",
         "submitted": "MCP đã gửi",
-        "liveConnections": "Kết nối đang hoạt động",
-        "activity": "Hoạt động"
+        "liveConnections": "Kết nối đang hoạt động"
       },
       "searchPlaceholder": "Tìm theo tên, alias, URL hoặc ID",
       "resultCount": "{{shown}} trên {{total}} server",
@@ -14814,8 +13871,6 @@
       "card": {
         "transport": "Transport:",
         "submittedBy": "Người gửi:",
-        "addressHidden": "Đã ẩn địa chỉ",
-        "addressMayBeCut": "Một phần địa chỉ có thể bị ẩn. Khi đó chỉ admin proxy mới phê duyệt được.",
         "rejectionReason": "Lý do từ chối: {{reason}}"
       },
       "errors": {
@@ -14825,7 +13880,6 @@
         "rulesSaved": "Đã lưu quy tắc gửi",
         "rulesSaveFailed": "Không thể lưu quy tắc gửi",
         "approved": "Đã phê duyệt MCP server \"{{serverName}}\"",
-        "proxyAdminApproves": "Cần admin proxy phê duyệt mục này. Tên của nó có thể đã được dùng, hoặc có cài đặt hay địa chỉ mà vai trò của bạn không được phê duyệt.",
         "approveFailed": "Không thể phê duyệt MCP server",
         "rejected": "Đã từ chối MCP server \"{{serverName}}\"",
         "rejectFailed": "Không thể từ chối MCP server"
@@ -14979,8 +14033,7 @@
         "cloud": "Đám mây",
         "system": "Hệ thống",
         "finance": "Tài chính",
-        "eCommerce": "Thương mại điện tử",
-        "googleWorkspace": "Google Workspace"
+        "eCommerce": "Thương mại điện tử"
       },
       "searchPlaceholder": "Tìm server...",
       "errors": {
@@ -15389,11 +14442,6 @@
         "connected": "Đã kết nối",
         "update": "Cập nhật",
         "connect": "Kết nối"
-      },
-      "oauthClient": {
-        "missing": "Cần client ID",
-        "configHint": "Đặt client_id cho server này trong config.yaml",
-        "add": "Thêm client ID"
       }
     },
     "userEnvVarsModal": {
@@ -15702,116 +14750,6 @@
         "callAgain": "Gọi lại",
         "call": "Gọi công cụ"
       }
-    },
-    "catalogInstall": {
-      "adding": "Đang cài đặt...",
-      "requestFailed": "Không thể xác nhận việc cài đặt {{servers}}. Kiểm tra danh sách server và log proxy trước khi thử lại.",
-      "addedServer": "Đã cài đặt {{server}}",
-      "access": {
-        "label": "Cài cho",
-        "admins": "Chỉ admin",
-        "everyone": "Tất cả mọi người",
-        "groups": "Nhóm truy cập MCP",
-        "groupsPlaceholder": "Chọn hoặc nhập nhóm truy cập MCP"
-      },
-      "proxyUrlWarning": "PROXY_BASE_URL chưa được đặt trên proxy này, nên người dùng có thể phải đăng nhập lại nhiều lần, và một số nhà cung cấp từ chối đăng nhập. Đặt nó thành URL HTTPS mà người dùng của bạn mở.",
-      "changing": "Đang thay đổi...",
-      "changed": "Đã đổi đối tượng được dùng {{server}}",
-      "changeUnconfirmed": "Không thể xác nhận thay đổi cho {{server}}. Danh sách này cho biết ai hiện đang có nó."
-    },
-    "vendorClient": {
-      "title": "Thêm client ID cho {{vendor}}",
-      "appliesTo": "Được dùng bởi: {{servers}}",
-      "nothingMissing": "Không còn server {{vendor}} nào thiếu client ID.",
-      "useNewApp": "Để dùng cái này thay thế, hãy sao chép nó vào cài đặt của server.",
-      "callbackUrl": "Callback URL",
-      "copyCallback": "Sao chép callback URL",
-      "setupGuide": "Mở hướng dẫn thiết lập",
-      "setupGuideFor": "Mở hướng dẫn thiết lập cho {{servers}}",
-      "scopes": "Scope cần cho phép trên ứng dụng: {{scopes}}",
-      "httpsNeeded": "{{vendor}} chỉ chấp nhận callback URL HTTPS. Trước tiên hãy đặt PROXY_BASE_URL thành URL HTTPS mà người dùng của bạn mở.",
-      "clientId": "Client ID",
-      "clientSecret": "Client secret",
-      "cancel": "Huỷ",
-      "save": "Lưu",
-      "saving": "Đang lưu...",
-      "saved": "Các server {{vendor}} giờ đã có client ID",
-      "saveFailed": "Chưa lưu cho: {{servers}}. Lưu lại để thử lại.",
-      "onlyCopy": "GitHub chỉ cấp client secret này một lần, và nó chưa được lưu.",
-      "discard": "Đóng mà không lưu",
-      "keptExisting": "Người khác đã thêm client cho {{servers}}. Client đó được giữ lại.",
-      "github": {
-        "description": "Tạo GitHub App từ đây. Nhập tổ chức sở hữu các repository của bạn. Chỉ thành viên của tổ chức mới đăng nhập được, và nếu không có tổ chức thì chỉ bạn đăng nhập được. Ứng dụng có thể đọc và ghi mã nguồn, issue và pull request. Thêm quyền khác trong cài đặt của ứng dụng trên GitHub. GitHub sẽ yêu cầu bạn xác nhận, rồi đưa bạn trở lại với client ID đã được điền.",
-        "organization": "Tổ chức (không bắt buộc)",
-        "create": "Tạo GitHub App",
-        "nameOnly": "Chỉ nhập tên tổ chức, không nhập địa chỉ.",
-        "stateMismatch": "GitHub App này không được khởi tạo từ tab này. Tạo lại từ Thêm client ID.",
-        "exchangeFailed": "GitHub không trả về client ID. Tạo lại ứng dụng, hoặc dán client ID và secret của nó.",
-        "installDescription": "Bước cuối: cài ứng dụng trên tài khoản sở hữu nó để ứng dụng truy cập được các repository ở đó. Nếu admin khác đã thêm client ID GitHub trước bạn, hãy cài ứng dụng của họ. Bạn cũng có thể làm việc này sau trong cài đặt của ứng dụng trên GitHub, tại mục Install App.",
-        "install": "Cài trên GitHub"
-      },
-      "slack": {
-        "description": "Mở Slack với ứng dụng đã được điền sẵn. Tạo ứng dụng, rồi dán client ID và secret của nó vào đây.",
-        "create": "Tạo ứng dụng Slack"
-      },
-      "microsoft": {
-        "description": "Chạy đoạn này trong Azure Cloud Shell (Bash) với quyền quản trị viên tenant. Nó tạo một ứng dụng và in ra tenant ID, client ID và secret để dán vào đây. Sau đó mở liên kết được in ra để phê duyệt quyền. Trang bạn được đưa đến có thể báo thiếu mã, bạn có thể bỏ qua.",
-        "tenantId": "Tenant ID",
-        "tenantFormat": "Chỉ ID hoặc tên miền, ví dụ contoso.onmicrosoft.com",
-        "copy": "Sao chép script"
-      }
-    },
-    "catalog": {
-      "ready": "Cài đặt một cú nhấp",
-      "readyDescription": "Dùng cài đặt khuyến nghị: chúng tôi điền sẵn địa chỉ server và cách mọi người đăng nhập, thường là bằng tài khoản của chính họ. Để thay đổi trước, hãy nhấn vào tên server.",
-      "needsSetup": "Cần thiết lập trước",
-      "needsSetupDescription": "Mỗi mục này cần bạn cung cấp một số thứ trước. Ban đầu chúng chỉ dành cho admin. Mở rộng cho nhiều người hơn trong cài đặt của từng mục.",
-      "add": "Cài đặt",
-      "setUp": "Thiết lập",
-      "added": "Đã cài đặt",
-      "needs": {
-        "client": "Cần client ID từ {{vendor}}",
-        "url": "Cần URL server của bạn",
-        "keys": "Cần key hoặc thông tin kết nối",
-        "command": "Chạy lệnh trên gateway của bạn",
-        "localhost": "Đăng nhập chỉ hoạt động trên gateway localhost"
-      },
-      "addedForEveryone": "Đã cài cho mọi người",
-      "addedForAdmins": "Đã cài cho admin",
-      "addedForGroups_other": "Đã cài cho {{count}} nhóm",
-      "changeToAdmins": "Đổi sang admin",
-      "changeToEveryone": "Đổi sang mọi người",
-      "changeToGroups_other": "Đổi sang {{count}} nhóm"
-    },
-    "activityTab": {
-      "title": "Lượt gọi công cụ",
-      "description": "Mọi lượt gọi công cụ MCP thực hiện qua gateway. Không hiển thị tham số và kết quả.",
-      "refresh": "Làm mới",
-      "loading": "Đang tải lượt gọi công cụ...",
-      "empty": "Không có lệnh gọi công cụ nào để hiển thị.",
-      "loadMore": "Tải thêm",
-      "range": {
-        "label": "Khoảng thời gian",
-        "days_other": "{{count}} ngày qua"
-      },
-      "status": {
-        "all": "Tất cả trạng thái",
-        "success": "Thành công",
-        "failure": "Thất bại"
-      },
-      "filters": {
-        "user": "ID người dùng",
-        "server": "Tên hoặc ID server",
-        "tool": "Tên công cụ"
-      },
-      "columns": {
-        "time": "Thời gian",
-        "user": "Người dùng",
-        "server": "Server",
-        "tool": "Công cụ",
-        "status": "Trạng thái",
-        "error": "Lỗi"
-      }
     }
   },
   "mcpTools": {
@@ -16070,7 +15008,6 @@
         "copied": "Đã sao chép!",
         "errorCode": "Mã lỗi:",
         "errorMessage": "Thông báo:",
-        "providerSpecificFields": "Chi tiết từ nhà cung cấp:",
         "tags": "Tag",
         "maskedCount": "Đã che {{count}}"
       },
@@ -16231,7 +15168,6 @@
         "outcome": {
           "passed": "ĐẠT",
           "flagged": "BỊ GẮN CỜ",
-          "intervened": "ĐÃ CAN THIỆP",
           "failed": "THẤT BẠI",
           "notRun": "CHƯA CHẠY"
         },
@@ -16428,13 +15364,10 @@
       },
       "tools": {
         "fallbackName": "Công cụ {{index}}",
-        "webSearch": "Tìm kiếm web",
         "title": "Công cụ",
         "summary": "Cung cấp {{provided}}, đã gọi {{called}}",
-        "summaryWithUnattributedSearch": "Cung cấp {{provided}}, xác nhận đã gọi {{called}} · Đã chạy tìm kiếm web",
         "called": "đã gọi",
         "notCalled": "chưa gọi",
-        "unattributedCall": "không xác định được lệnh gọi",
         "description": "Mô tả",
         "formatted": "Đã định dạng",
         "parameters": "Tham số",
@@ -16564,10 +15497,7 @@
         "loading": "Đang tải log request…",
         "searchPlaceholder": "Tìm log theo ID…",
         "filtersTitle": "Bộ lọc",
-        "filtersDescription": "Thu hẹp log request",
-        "openSessionRowLabel": "Mở session {{id}}",
-        "openRequestRowLabel": "Mở request {{id}}",
-        "openRequestRowLabelNoId": "Mở request"
+        "filtersDescription": "Thu hẹp log request"
       },
       "filters": {
         "search": "Tìm kiếm",
@@ -16690,8 +15620,7 @@
         "action": "Hành động",
         "allActions": "Tất cả hành động",
         "table": "Bảng",
-        "allTables": "Tất cả bảng",
-        "openRowLabel": "Mở nhật ký kiểm tra {{action}} {{objectId}}"
+        "allTables": "Tất cả bảng"
       },
       "columns": {
         "timestamp": "Thời điểm",
@@ -16789,8 +15718,7 @@
       "failedRequests": "Request thất bại",
       "avgResponseTimeMs": "Thời gian phản hồi TB (ms)",
       "cacheReadInputTokens": "Token đầu vào đọc từ cache",
-      "cacheCreationInputTokens": "Token đầu vào tạo cache",
-      "cacheHitRate": "Tỷ lệ cache hit"
+      "cacheCreationInputTokens": "Token đầu vào tạo cache"
     },
     "topKeys": {
       "title": "Virtual key chi tiêu nhiều nhất",
@@ -16820,16 +15748,6 @@
       "promptCaching": "Số liệu prompt cache",
       "cacheRead": "Đọc cache: {{tokens}} token",
       "cacheCreation": "Tạo cache: {{tokens}} token",
-      "cacheHitRate": "Tỷ lệ cache hit: {{rate}}",
-      "cacheHitRateFormula": "Token đọc từ cache / tổng token đầu vào × 100 (không tính token đầu ra)",
-      "cacheHitRateNoData": "Không có dữ liệu",
-      "cacheViewLabel": "Chế độ xem prompt cache",
-      "cacheViewTokens": "Token",
-      "cacheViewHitRate": "Tỷ lệ hit %",
-      "cacheReadLabel": "Đọc cache",
-      "cacheCreationLabel": "Tạo cache",
-      "totalInputLabel": "Tổng đầu vào",
-      "tokensCount": "{{tokens}} token",
       "totalTokensOverTime": "Tổng token theo thời gian",
       "totalRequestsOverTime": "Tổng request theo thời gian"
     },
@@ -16891,6 +15809,79 @@
     "placeholder": "Chọn chính sách (phiên bản production hoặc đã xuất bản)"
   },
   "usage": {
+    "wrapped": {
+      "open": "LiteLLM Wrapped",
+      "announcement": "Xem Wrapped {{year}} của bạn",
+      "homeBadge": "Mới",
+      "banner": {
+        "description": "Nhìn lại một năm của gateway qua số request, model và nhiều hơn nữa.",
+        "open": "Mở Wrapped",
+        "dismiss": "Bỏ qua"
+      },
+      "release": "Đã cài v{{version}}",
+      "version": "v{{version}}",
+      "cardTitle": "{{year}} của tôi",
+      "insights": {
+        "growth": "Tăng trưởng request",
+        "growthMonths": "{{first}} đến {{last}}",
+        "tool": "Công cụ AI dùng nhiều nhất",
+        "multiple": "{{value}}×",
+        "cacheBaseline": "chi tiêu ước tính trước khi dùng cache"
+      },
+      "title": "Năm {{year}} của gateway, gói gọn.",
+      "description": "Xem nhóm của bạn đã định tuyến những gì qua gateway LiteLLM này trong năm nay. Chia sẻ số liệu hoặc tải bản tổng kết.",
+      "share": {
+        "linkedIn": "Chia sẻ lên LinkedIn",
+        "x": "Chia sẻ lên X",
+        "tokensText": "LiteLLM Wrapped {{year}} của tôi: {{requests}} request và {{value}} token.",
+        "spendText": "LiteLLM Wrapped {{year}} của tôi: {{requests}} request và {{value}} chi tiêu."
+      },
+      "releaseNotes": "Đọc ghi chú phát hành",
+      "download": "Tải PNG",
+      "downloading": "Đang tải PNG",
+      "downloadFailed": "Không thể tải hình ảnh. Hãy thử lại.",
+      "metric": {
+        "label": "Chỉ số tổng kết",
+        "spend": "Chi tiêu"
+      },
+      "close": "Đóng",
+      "requests": "Request",
+      "tokens": "Token",
+      "routed": "Định tuyến qua LiteLLM",
+      "topModel": "Model dùng nhiều nhất",
+      "topAgents": "Agent nhiều request nhất",
+      "topClients": "Client nhiều request nhất",
+      "empty": "Năm nay chưa ghi nhận mức dùng nào.",
+      "preparing": "Đang chuẩn bị bản tổng kết",
+      "unavailable": "Không có bản tổng kết",
+      "partial": "Bản tổng kết chưa đầy đủ. Một phần mức dùng không được tính vào.",
+      "peakDay": "Ngày cao điểm",
+      "requestCount_other": "{{formatted}} request",
+      "cacheSaved": "Tiết kiệm nhờ cache",
+      "providers": "Nhà cung cấp",
+      "unattributed": "Không rõ nguồn",
+      "modelsUsed": "Số model đã dùng",
+      "busiestWeekday": "Thứ bận nhất trong tuần",
+      "totalSpend": "Tổng chi tiêu",
+      "gatewayLevel": "Cấp độ gateway",
+      "monthlyRequests": "Request theo tháng",
+      "dailyRequests": "Request theo ngày",
+      "weekdays": {
+        "Monday": "Thứ Hai",
+        "Tuesday": "Thứ Ba",
+        "Wednesday": "Thứ Tư",
+        "Thursday": "Thứ Năm",
+        "Friday": "Thứ Sáu",
+        "Saturday": "Thứ Bảy",
+        "Sunday": "Chủ Nhật"
+      },
+      "levels": {
+        "active": "Gateway năng động",
+        "single_model": "Chuyên gia một model",
+        "multi_model": "Bậc thầy đa model",
+        "multi_provider": "Bậc thầy đa nhà cung cấp"
+      }
+    },
     "pageView": {
       "accessDenied": "Bạn không có quyền truy cập chế độ xem mức dùng đó",
       "linkCopied": "Đã sao chép liên kết",
@@ -16905,13 +15896,11 @@
         "mcpServerActivity": "Hoạt động MCP server",
         "endpointActivity": "Hoạt động endpoint",
         "errors": "Lỗi",
-        "providerCostReconciliation": "Đối soát chi phí nhà cung cấp",
-        "more": "Thêm"
+        "providerCostReconciliation": "Đối soát chi phí nhà cung cấp (Beta)"
       },
       "promptCaching": {
         "lowBadge": "{{count}} thấp",
         "overviewAlertTitle_other": "Cảnh báo prompt cache: {{count}} model có độ bao phủ cache thấp hoặc giảm xuống dưới {{threshold}}%",
-        "moreFlagged": "+{{count}} mục khác",
         "openTab": "Mở Prompt cache",
         "alertThreshold": "Ngưỡng cảnh báo",
         "alertThresholdLabel": "Ngưỡng cảnh báo cache thấp",
@@ -17162,22 +16151,8 @@
       }
     },
     "overview": {
-      "viewAll": "Xem tất cả",
-      "selectedPeriod": "Trong khoảng thời gian đã chọn",
-      "description": "Nắm được chi tiêu, lưu lượng và tình trạng request.",
-      "viewModels": "Xem tất cả model",
-      "viewKeys": "Xem tất cả virtual key",
-      "viewUsers": "Xem tất cả người dùng",
-      "successRate": "Tỷ lệ thành công",
-      "successDescription": "Request thành công / tổng request",
-      "notAvailable": "N/A",
-      "noRequests": "Không có request nào trong kỳ này",
-      "investigateFailures_other": "Kiểm tra {{count}} request thất bại",
-      "metricHint": "Chọn một chỉ số để xem xu hướng bên dưới",
-      "trendControls": "Điều khiển xu hướng mức dùng",
       "topVirtualKeys": "Virtual key hàng đầu",
       "topUsersBySpend": "Người dùng chi tiêu nhiều nhất",
-      "requestCount_other": "{{total}} request",
       "otherSeries": "Khác",
       "weekOf": "Tuần {{date}}"
     },
@@ -17246,7 +16221,6 @@
         "claudeCode": "Coding agent của Anthropic",
         "claudeUnspecified": "Không nhận diện được client",
         "codex": "Coding agent của OpenAI",
-        "moyai": "Không gian làm việc và điều phối agent",
         "opencode": "Coding agent mã nguồn mở trên terminal",
         "cursor": "Trình soạn mã AI",
         "copilot": "Trợ lý lập trình của GitHub",
@@ -17376,7 +16350,6 @@
         "remove": "Gỡ",
         "noDeployments": "Không có",
         "notTracked": "Chưa theo dõi chi phí cố định",
-        "feeNotSet": "Chưa đặt phí hằng tháng cho tài khoản thuê bao {{provider}} {{accountId}} nên chi phí cố định không được theo dõi",
         "noPeriodsInRange": "Không có trong khoảng",
         "title": "Chi phí cố định thuê bao",
         "loadFailed": "Không thể tải tài khoản thuê bao cho khoảng này.",
@@ -17697,13 +16670,6 @@
       "panelTitle": "Hoạt động người dùng",
       "noUser": "(không có người dùng)"
     },
-    "topTeams": {
-      "title": "Nhóm chi tiêu nhiều nhất",
-      "viewAll": "Xem tất cả nhóm",
-      "loading": "Đang tải các nhóm hàng đầu",
-      "failed": "Không thể tải mức dùng nhóm.",
-      "empty": "Không có mức dùng nhóm trong khoảng này"
-    },
     "topUsers": {
       "failed": "Không thể tải người dùng hàng đầu.",
       "retry": "Thử lại",
@@ -17970,7 +16936,7 @@
       "adminOnly": "Đối soát chi phí nhà cung cấp chỉ dành cho proxy admin",
       "description": "Hoá đơn của từng nhà cung cấp so với số LiteLLM ghi nhận, theo ngày UTC",
       "invalidFilters": "Chọn ngày bắt đầu không sau ngày kết thúc, cận dưới trong khoảng 0 đến 1 và cận trên lớn hơn 1",
-      "loading": "Đang đọc hoá đơn nhà cung cấp, còn chờ {{providers}}",
+      "loading": "Đang đọc hoá đơn nhà cung cấp...",
       "pendingNote_other": "Hoá đơn nhà cung cấp mất khoảng {{count}} ngày để chốt, nên các thẻ, chênh lệch và tổng theo nhà cung cấp chỉ tính đến ngày {{day}}",
       "pendingTitle_other": "Từ {{first}} đến {{last}} chưa được tính."
     },
@@ -17988,7 +16954,6 @@
       "gapOver": "LiteLLM ghi nhận nhiều hơn hoá đơn",
       "gapUnder": "Hoá đơn nhiều hơn LiteLLM ghi nhận",
       "gapNone": "Hoá đơn khớp với số LiteLLM ghi nhận",
-      "loading": "đang tải",
       "notConnected": "chưa kết nối",
       "through": "Đến hết {{day}}"
     },
@@ -18525,10 +17490,6 @@
         "softBudget": "Ngân sách mềm:",
         "budgetReset": "Đặt lại ngân sách:",
         "never": "Không bao giờ",
-        "budgetWindow": {
-          "line": "Khung ngân sách ({{duration}}): ${{limit}}",
-          "lineWithSpent": "Khung ngân sách ({{duration}}): ${{limit}}, đã chi ${{spent}}"
-        },
         "perModelBudget": {
           "line": "Ngân sách theo model ({{model}}): ${{limit}} mỗi {{period}}",
           "lineWithSpent": "Ngân sách theo model ({{model}}): ${{limit}} mỗi {{period}}, đã chi ${{spent}}"
@@ -19577,14 +18538,6 @@
       "extraction": "Extraction - /v1/extraction"
     },
     "providerAuthTypes": {
-      "anthropicApiKey": {
-        "description": "Dùng API key Anthropic hoặc chuyển tiếp key của bên gọi."
-      },
-      "claudeSubscription": {
-        "label": "OAuth gói thuê bao Claude",
-        "token": "Token OAuth gói thuê bao",
-        "description": "Dùng setup token Claude Code của riêng bạn. Tắt mức dùng bổ sung (extra usage) trong Claude để tránh bị tính phí vượt mức."
-      },
       "sharedDeviceLogin": {
         "label": "Đăng nhập thiết bị dùng chung",
         "description": "Một lần đăng nhập thiết bị GitHub trên máy chủ proxy, lưu trong tệp token của nó, được dùng cho mọi bên gọi model dùng thông tin xác thực này."
@@ -20529,7 +19482,6 @@
       "teamSelectionRequiredDescription": "Là admin nhóm, bạn cần chọn nhóm của mình trước khi thêm model.",
       "provider": "Nhà cung cấp",
       "providerHint": "Ví dụ: OpenAI, Azure OpenAI, Anthropic, Bedrock, v.v.",
-      "browseProviderPlugins": "Duyệt plugin cộng đồng trong Provider Directory",
       "required": "Bắt buộc",
       "noProvidersFound": "Không tìm thấy nhà cung cấp nào",
       "loadingProviders": "Đang tải nhà cung cấp...",
@@ -20596,8 +19548,8 @@
       "cacheWriteCost": "Chi phí ghi cache (mỗi 1M token)",
       "cacheWriteCostHint": "Nếu để trống, mặc định bằng Chi phí đầu vào (backend dùng input_cost_per_token khi chưa đặt đơn giá ghi cache).",
       "cacheWriteCost1h": "Chi phí ghi cache (1 giờ, mỗi 1M token)",
-      "cacheWriteCost1hHint": "Đơn giá ghi prompt cache với TTL 1 giờ (cache_control ttl 1h của Anthropic). Nếu để trống, model đã biết dùng đơn giá 1 giờ trong cost map, còn lại lấy giá trị cao hơn giữa hai lần Chi phí đầu vào và 1.6 lần Chi phí ghi cache, và bằng 0 khi Chi phí ghi cache là 0.",
-      "cacheWriteCost1hPlaceholder": "Mặc định theo đơn giá 1 giờ trong cost map, nếu không có thì suy ra từ Chi phí đầu vào và Chi phí ghi cache",
+      "cacheWriteCost1hHint": "Đơn giá ghi prompt cache với TTL 1 giờ (cache_control ttl 1h của Anthropic). Nếu để trống, model đã biết dùng đơn giá 1 giờ trong cost map, còn lại dùng Chi phí ghi cache.",
+      "cacheWriteCost1hPlaceholder": "Mặc định theo đơn giá 1 giờ trong cost map, nếu không có thì theo Chi phí ghi cache",
       "costPerSecond": "Chi phí mỗi giây",
       "useInPassThrough": "Dùng trong route pass-through",
       "useInPassThroughHint": "Cho phép dùng các thông tin xác thực này trong route pass-through. <docs>Tìm hiểu thêm</docs>",
@@ -20688,7 +19640,6 @@
       "baseModelHelp": "Model thực tế mà bản triển khai azure của bạn dùng. Dùng để theo dõi chi phí chính xác. Chọn tên tại <docs>đây</docs>"
     },
     "handleAddModelSubmit": {
-      "dataplaneChanged": "Dataplane đã thay đổi. Các model còn lại chưa được gửi.",
       "failedToParseExtraParams": "Không thể phân tích tham số bổ sung của LiteLLM: {{error}}",
       "failedToCreateModel": "Không thể tạo model: {{error}}",
       "failedToAddModel": "Không thể thêm model: {{error}}"
@@ -20940,12 +19891,10 @@
       "addSubmit": "Thêm thông tin xác thực"
     },
     "userConnectionsPanel": {
-      "claudeConnected": "Đã liên kết với Claude Code",
-      "claudeConnect": "Chạy lite credentials connect --claude-code với tên thông tin xác thực này trong terminal.",
-      "disconnected": "Đã ngắt kết nối tài khoản",
-      "disconnectFailed": "Không thể ngắt kết nối tài khoản",
+      "disconnected": "Đã ngắt kết nối GitHub Copilot",
+      "disconnectFailed": "Không thể ngắt kết nối GitHub Copilot",
       "title": "Kết nối của bạn",
-      "description": "Quản lý kết nối cho tài khoản của bạn. Claude Code lưu thông tin đăng nhập trên thiết bị của bạn.",
+      "description": "Thông tin xác thực dùng tài khoản của chính bạn. Kết nối một lần, các request của bạn đến model dùng thông tin này sẽ dùng quyền truy cập của bạn.",
       "credential": "Thông tin xác thực",
       "provider": "Nhà cung cấp",
       "status": "Trạng thái",
@@ -21256,12 +20205,11 @@
       },
       "createdBy": {
         "definedInConfig": "Định nghĩa trong cấu hình",
-        "enterpriseFeature": "Tính năng enterprise",
         "unknown": "Không rõ",
         "unknownDate": "Không rõ ngày"
       },
       "costs": {
-        "perSecondTooltip": "Chi phí mỗi 1M token; /s là chi phí mỗi giây đầu vào hoặc đầu ra",
+        "perSecondTooltip": "Chi phí mỗi 1M token; /s là chi phí mỗi giây đầu ra",
         "tooltip": "Chi phí mỗi 1M token",
         "input": "VÀO",
         "output": "RA"
@@ -21325,7 +20273,7 @@
     "accessGroupBudgetColumns": {
       "blocked": {
         "notAdmin": "Chỉ proxy admin mới có thể thay đổi ngân sách nhóm truy cập",
-        "unsafePathSegment": "Không thể đặt ngân sách cho nhóm có tên chứa đoạn đường dẫn không an toàn"
+        "slashInName": "Không thể đặt ngân sách cho nhóm có tên chứa dấu gạch chéo"
       },
       "actions": {
         "open": "Mở thao tác ngân sách cho {{accessGroup}}",
@@ -21769,8 +20717,8 @@
       },
       "cacheWriteCost1h": {
         "label": "Chi phí ghi cache (1 giờ, mỗi 1M token)",
-        "placeholder": "Mặc định theo đơn giá 1 giờ trong cost map, nếu không có thì suy ra từ Chi phí đầu vào và Chi phí ghi cache",
-        "description": "Đơn giá ghi prompt cache với TTL 1 giờ. Nếu để trống khi lưu, model đã biết dùng đơn giá 1 giờ trong cost map, ngược lại lấy giá trị lớn hơn giữa 2 lần chi phí input và 1,6 lần chi phí ghi cache, và bằng 0 khi chi phí ghi cache là 0."
+        "placeholder": "Mặc định theo đơn giá 1 giờ trong cost map, nếu không có thì theo Chi phí ghi cache",
+        "description": "Đơn giá ghi prompt cache với TTL 1 giờ. Nếu để trống khi lưu, model đã biết dùng đơn giá 1 giờ trong cost map, còn lại dùng Chi phí ghi cache."
       },
       "apiBase": {
         "label": "API Base",
@@ -21803,10 +20751,6 @@
       "streamTimeout": {
         "label": "Timeout khi stream (giây)",
         "placeholder": "Nhập timeout khi stream"
-      },
-      "keepaliveTimeout": {
-        "label": "Timeout Keep-Alive (giây)",
-        "placeholder": "Nhập timeout keep-alive với upstream"
       },
       "modelAccessGroups": {
         "label": "Nhóm truy cập model",
@@ -21856,15 +20800,6 @@
       },
       "team": {
         "label": "Nhóm"
-      },
-      "longContextInputCost": {
-        "label": "Chi phí input trên {{threshold}} token (mỗi 1M token)"
-      },
-      "longContextOutputCost": {
-        "label": "Chi phí output trên {{threshold}} token (mỗi 1M token)"
-      },
-      "longContextCost": {
-        "placeholder": "Theo cost map nếu để trống"
       }
     },
     "validation": {
@@ -21880,14 +20815,6 @@
     "actions": {
       "cancel": "Huỷ",
       "saveChanges": "Lưu thay đổi"
-    },
-    "customPricing": {
-      "label": "Giá tuỳ chỉnh",
-      "onDescription": "Giá đặt ở đây ghi đè cost map của model này. Tắt rồi lưu để xoá.",
-      "offDescription": "Model này theo cost map của model. Bật để đặt giá riêng.",
-      "warningTitle": "Không khuyến nghị dùng giá tuỳ chỉnh",
-      "warning": "Đặt giá tuỳ chỉnh rất rủi ro, bạn tự chịu trách nhiệm. Chúng tôi khuyên dùng cost map của model và làm mới định kỳ. Nếu mạng của bạn không cho phép kết nối ra ngoài, xem <docs/>. Giá đặt tuỳ chỉnh được giữ nguyên khi cost map được làm mới.",
-      "customBadge": "Tuỳ chỉnh"
     }
   },
   "modelInfoView": {
@@ -22021,32 +20948,12 @@
       "schedule": "Lên lịch"
     }
   },
-  "modelRuntimePricing": {
-    "title": "Giá khi chạy",
-    "description": "Giá mà proxy này dùng để tính tiền các lượt gọi của model này, đọc từ phép tính chi phí đang chạy.",
-    "billedFromDeployment": "Model này tự đặt giá. Các trường để trống lấy từ dòng cost map của {{row}}, và đơn giá không có trong bảng này được tính $0.",
-    "billedFromPtu": "Model này tính chi phí cố định theo giờ cho provisioned throughput (PTU), nên giá theo token không áp dụng. Lượt gọi mà Azure chuyển tràn sang dung lượng pay-as-you-go vẫn tính theo token.",
-    "ptuHourlyRate": "${{cost}} mỗi PTU mỗi giờ",
-    "ptuNotBilled": "Model này có đặt các trường PTU nhưng không được tính tiền theo đó: tính năng phân bổ chi phí PTU đang tắt hoặc cấu hình PTU chưa đầy đủ. Áp dụng giá theo token bên dưới.",
-    "billedFromCostMap": "Tính theo dòng cost map {{row}}.",
-    "requestDependent": "Dòng này có thể thay đổi theo model, region hoặc service tier mà nhà cung cấp báo trong phản hồi.",
-    "providerCostBeatsCustomPrice": "Khi nhà cung cấp trả về tổng chi phí trong phản hồi, tổng đó được dùng để tính tiền thay cho các giá này, trừ lượt gọi hình ảnh và video. Đặt custom_pricing_overrides_provider_returned_cost: true trong litellm_settings để tính theo các giá này.",
-    "providerCostBeatsListedPrice": "Khi nhà cung cấp trả về tổng chi phí trong phản hồi, tổng đó được dùng để tính tiền thay cho các giá này.",
-    "unresolved": "Không xác định được giá cho model này trước khi gọi. Các lượt gọi được tính theo dòng cost map mà phản hồi nêu, hoặc $0 khi không dòng nào có giá.",
-    "baseModel": "base_model: {{value}}",
-    "pricingProvider": "pricing_provider: {{value}}",
-    "field": "Trường",
-    "price": "Giá",
-    "source": "Nguồn",
-    "sourceCostMap": "Cost map ({{row}})"
-  },
   "modelPricingSummary": {
     "followsCostMap": "Theo cost map của model",
     "customPricing": "Giá tuỳ chỉnh",
     "overridesCostMap": "Ghi đè cost map của model cho {{fields}}",
     "inputPerMillion": "Input: ${{cost}}/1M token",
     "outputPerMillion": "Output: ${{cost}}/1M token",
-    "inputPerSecond": "Input: {{cost}}",
     "outputPerSecond": "Output: {{cost}}",
     "outputPerSecondTier": "Output ({{resolution}}): {{cost}}"
   },
@@ -22367,9 +21274,6 @@
         "maxBudgetDescription": "Ngân sách tối đa mặc định cho người dùng mới",
         "resetBudget": "Đặt lại ngân sách",
         "resetBudgetDescription": "Tần suất đặt lại ngân sách mặc định",
-        "tpmLimitDescription": "Giới hạn token mỗi phút mặc định cho người dùng mới",
-        "rpmLimitDescription": "Giới hạn request mỗi phút mặc định cho người dùng mới",
-        "maxParallelRequestsDescription": "Số request song song tối đa mặc định cho người dùng mới",
         "models": "Model mặc định",
         "modelsDescription": "Các model người dùng mới được truy cập",
         "teams": "Nhóm mặc định"
@@ -22419,8 +21323,7 @@
       },
       "tabs": {
         "users": "Người dùng",
-        "defaultSettings": "Cài đặt người dùng mặc định",
-        "roles": "Vai trò"
+        "defaultSettings": "Cài đặt người dùng mặc định"
       },
       "defaultSettingsLoading": "Đang tải cài đặt người dùng mặc định",
       "deleteModal": {
@@ -22558,16 +21461,6 @@
         "lastUpdated": "Cập nhật lần cuối",
         "maxBudget": "Ngân sách tối đa",
         "budgetReset": "Đặt lại ngân sách",
-        "budgetWindows": "Khung ngân sách",
-        "budgetWindow": {
-          "line": "${{limit}} mỗi {{duration}}",
-          "lineWithSpent": "${{limit}} mỗi {{duration}}, đã chi ${{spent}}"
-        },
-        "perModelBudgets": "Ngân sách theo model",
-        "perModelBudget": {
-          "line": "{{model}}: ${{limit}} mỗi {{period}}",
-          "lineWithSpent": "{{model}}: ${{limit}} mỗi {{period}}, đã chi ${{spent}}"
-        },
         "metadata": "Metadata",
         "mcpPermissions": "Quyền MCP",
         "notSet": "Chưa đặt",
@@ -22597,21 +21490,10 @@
         "memberRole": "Vai trò thành viên",
         "submit": "Thêm vào nhóm",
         "submitting": "Đang thêm..."
-      },
-      "roles": {
-        "title": "Vai trò",
-        "none": "Chưa gán vai trò nào",
-        "add": "Thêm vai trò",
-        "remove": "Gỡ {{name}}",
-        "unknown": "Không khả dụng",
-        "licenseNeeded": "Cần giấy phép enterprise để thêm vai trò.",
-        "unsupportedId": "Không thể quản lý vai trò cho ID người dùng này.",
-        "name": "Tên vai trò"
       }
     },
     "editView": {
       "errors": {
-        "maxParallelRequests": "Nhập 2147483647 trở xuống",
         "rateLimit": "Nhập số nguyên không âm, hoặc để trống để không giới hạn",
         "budgetRequired": "Vui lòng nhập ngân sách hoặc chọn Ngân sách không giới hạn"
       },
@@ -22637,7 +21519,6 @@
         "noChange": "Không thay đổi",
         "tpmLimit": "Giới hạn TPM",
         "rpmLimit": "Giới hạn RPM",
-        "maxParallelRequests": "Số request song song tối đa",
         "rateLimitHint": "Áp dụng cho tất cả key mà người dùng này sở hữu. Giới hạn của nhóm và key vẫn là mức trần.",
         "rateLimitPlaceholder": "Không giới hạn",
         "modelMaxBudgetHint": "Giới hạn chi tiêu của người dùng này trên từng model, mỗi model có chu kỳ đặt lại riêng. Áp dụng cho mọi key mà người dùng nắm giữ.",
@@ -22650,65 +21531,6 @@
       "actions": {
         "cancel": "Huỷ",
         "save": "Lưu thay đổi"
-      }
-    },
-    "roles": {
-      "gone": "Vai trò này không còn tồn tại.",
-      "intro": "Các bộ quyền bạn cấp từ trang của người dùng. Chúng có hiệu lực khi người đó đang đăng nhập, không bao giờ qua API key.",
-      "trusted": "Tin cậy",
-      "trustedHint": "Quyền tin cậy trao quyền lực thực sự trên gateway, hãy cấp cẩn thận.",
-      "loading": "Đang tải vai trò",
-      "builtIn": "Có sẵn",
-      "delete": "Xoá",
-      "columns": {
-        "role": "Vai trò",
-        "type": "Loại",
-        "permissions": "Quyền",
-        "actions": "Thao tác"
-      },
-      "deleteModal": {
-        "title": "Xoá vai trò",
-        "message": "Không thể xoá vai trò mà người dùng còn đang giữ.",
-        "information": "Thông tin vai trò"
-      },
-      "toasts": {
-        "notDeleted": "Chưa xoá được vai trò",
-        "deleted": "Đã xoá {{name}}",
-        "saved": "Đã lưu {{name}}"
-      },
-      "create": "Tạo vai trò",
-      "edit": "Sửa",
-      "licenseNeeded": "Cần giấy phép enterprise để tạo vai trò.",
-      "editor": {
-        "createTitle": "Tạo vai trò",
-        "editTitle": "Sửa vai trò",
-        "name": "Tên",
-        "description": "Mô tả",
-        "permissions": "Quyền",
-        "nameRequired": "Nhập tên",
-        "changed": "Vai trò này đã thay đổi trong lúc bạn đang sửa. Tải lại sẽ thay nội dung bạn đã nhập bằng phiên bản đã lưu.",
-        "permissionsRequired": "Chọn ít nhất một quyền",
-        "reload": "Tải lại vai trò",
-        "cancel": "Huỷ",
-        "save": "Lưu",
-        "selected": "{{selected}} / {{total}}"
-      },
-      "title": "Vai trò",
-      "custom": "Tuỳ chỉnh",
-      "actions": "Mở thao tác cho {{name}}",
-      "view": "Xem",
-      "newer": "Được thêm bởi phiên bản LiteLLM mới hơn",
-      "areas": {
-        "servers": "MCP server",
-        "toolsets": "Toolset",
-        "submissions": "Bài gửi",
-        "history": "Log và lịch sử",
-        "guardrails": "Guardrail",
-        "other": "Khác"
-      },
-      "empty": {
-        "title": "Chưa có vai trò nào",
-        "body": "Các vai trò bạn có thể cấp cho mọi người sẽ hiển thị tại đây."
       }
     }
   },
@@ -23334,182 +22156,6 @@
       "infrastructure": "Một nơi, trên hạ tầng của bạn",
       "findProblems": "Tìm điều cần sửa",
       "nextRun": "Thông tin cho lượt chạy sau"
-    }
-  },
-  "lensSpendInsights": {
-    "title": "Lens Spend Insights",
-    "beta": "Spend Insights là tính năng mới đang ở bản beta. Lens cũ chỉ cách một cú nhấp.",
-    "views": {
-      "goToOld": "Quay lại chế độ cũ",
-      "tryInsights": "Thử Spend Insights"
-    },
-    "demo": {
-      "badge": "Dữ liệu demo",
-      "notice": "Số liệu thật sẽ xuất hiện khi bật gắn nhãn chi tiêu Lens trên proxy."
-    },
-    "loadFailed": "Không tải được thông tin chi tiêu",
-    "filters": {
-      "label": "Bộ lọc",
-      "facets": {
-        "organization": "Tổ chức",
-        "team": "Nhóm",
-        "project": "Dự án",
-        "user": "Người dùng",
-        "client": "Client",
-        "model": "Model"
-      },
-      "search": "Tìm {{label}}",
-      "noOptions": "Không có gì khớp",
-      "count_other": "Đã chọn {{count}}",
-      "activeLabel": "{{label}}: {{names}}",
-      "otherClient": "Client khác",
-      "outsideGateway": "Chạy ngoài gateway nên mức dùng không được đo",
-      "unlinkedPrs": "Gồm các PR đã merge không liên kết session nào",
-      "copilotExcluded": "GitHub Copilot chạy ngoài gateway nên mức dùng của nó không nằm trong các số này.",
-      "ignored": "Hiện chỉ bộ lọc ngày hoạt động với dữ liệu thật. Các bộ lọc khác trong liên kết này không được áp dụng.",
-      "clear": "Xoá lọc",
-      "share": "Chia sẻ",
-      "shareHint": "Sao chép liên kết tới chế độ xem này. Chỉ người đăng nhập được và xem được dữ liệu này mới mở được.",
-      "linkCopied": "Đã sao chép liên kết. Liên kết mở được với người đăng nhập được và xem được dữ liệu này."
-    },
-    "noMatches": {
-      "title": "Không có gì khớp với bộ lọc này",
-      "detail": "Thử khoảng ngày rộng hơn hoặc gỡ bớt bộ lọc."
-    },
-    "unavailable": {
-      "title": "Không khả dụng",
-      "notConnected": "Chưa kết nối",
-      "notByClient": "Không theo dõi theo client",
-      "notByModel": "Không theo dõi theo model",
-      "notByPerson": "Không theo dõi theo từng người",
-      "noData": "Không có dữ liệu trong phần đã chọn",
-      "note": "{{reason}}: {{names}}."
-    },
-    "kpis": {
-      "aiSpend": "Chi tiêu AI",
-      "aiTokens": "Token AI",
-      "costPerSession": "Chi phí mỗi session",
-      "costPerMillionTokens": "Chi phí mỗi 1M token",
-      "mergedPrs": "PR đã merge",
-      "cycleTime": "Cycle time trung vị",
-      "defects": "Lỗi sau phát hành",
-      "costPerPr": "Chi phí mỗi PR",
-      "gatewayOnly": "Chỉ gateway",
-      "viaGateway": "{{spend}} qua gateway"
-    },
-    "units": {
-      "hours": "{{value}}h",
-      "minutes": "{{value}} phút",
-      "perDay": "{{value}} mỗi ngày"
-    },
-    "outcomes": {
-      "title": "Kết quả kỹ thuật",
-      "compared": "{{current}} so với {{previous}}",
-      "sources": {
-        "all": "Dữ liệu GitHub, Jira và thanh toán",
-        "deliveryAndGateway": "Dữ liệu GitHub, Jira và gateway",
-        "gateway": "Dữ liệu gateway"
-      },
-      "chartTitle": "Mức dùng AI và bàn giao",
-      "sameDays": "Ngày {{from}}–{{to}} của mỗi tháng",
-      "month": "Tháng",
-      "spendByTask": "Chi tiêu theo công việc",
-      "classified": "{{spend}} chi tiêu gateway đã phân loại",
-      "classifiedAndSubscriptions": "{{spend}} chi tiêu gateway đã phân loại · {{subscriptions}} gói thuê bao",
-      "unlinkedPrs_other": "Client khác gồm {{count}} PR đã merge không liên kết session nào.",
-      "noDelivery": "Kết quả chỉ tính các nhóm có dữ liệu GitHub và Jira đã liên kết. Không nhóm nào khớp bộ lọc này."
-    },
-    "takeaway": {
-      "selection": "Những người đã chọn",
-      "selectionInSentence": "những người đã chọn",
-      "narrowed": "Với bộ lọc này, {{takeaway}}",
-      "noPrs": "PR đã merge: {{reason}}.",
-      "prs": {
-        "up_other": "{{name}} đã merge nhiều hơn {{count}} PR.",
-        "down_other": "{{name}} đã merge ít hơn {{count}} PR."
-      },
-      "cycle": {
-        "up_other": "Cycle time trung vị tăng {{count}} giờ.",
-        "down_other": "Cycle time trung vị giảm {{count}} giờ."
-      },
-      "cost": {
-        "outpaced": "Chi tiêu tăng nhanh hơn sản lượng, thêm {{amount}} mỗi PR.",
-        "up": "Chi phí mỗi PR tăng {{amount}}.",
-        "down": "Chi phí mỗi PR giảm {{amount}}."
-      },
-      "caveat": "Chi phí mỗi PR gồm cả gói thuê bao. Các xu hướng này không xác lập nguyên nhân.",
-      "caveatGateway": "Chi phí mỗi PR chỉ tính chi tiêu gateway. Các xu hướng này không xác lập nguyên nhân."
-    },
-    "delivery": {
-      "title": "Tình trạng bàn giao",
-      "deployments": "Lượt triển khai",
-      "changeFailureRate": "Tỷ lệ thay đổi gây lỗi",
-      "leadTime": "Lead time cho thay đổi",
-      "recoveryTime": "Thời gian khôi phục trung vị"
-    },
-    "cache": {
-      "share": "{{share}} token input lấy từ cache",
-      "improvable_other": "{{count}} session có thể dùng lại nhiều input hơn",
-      "unavailable": "Mức dùng cache"
-    },
-    "teams": {
-      "title": "Chi tiêu AI theo nhóm",
-      "sources": "Gateway và gói thuê bao",
-      "tableTitle": "Chi tiêu AI so với PR đã merge",
-      "darkerHint": "Ô đậm hơn là tổng cao hơn",
-      "brighterHint": "Ô sáng hơn là tổng cao hơn",
-      "teamOrPerson": "Nhóm / người",
-      "costPerPr": "Chi phí / PR",
-      "sessions": "Session",
-      "noPrData": "Không có dữ liệu PR",
-      "footnote": {
-        "live": "Mở rộng một nhóm để xem từng người. Review, hỗ trợ và nghiên cứu có thể tạo giá trị mà không cần merge.",
-        "demo": "Mở rộng một nhóm để xem từng người. Chỉ Engineering có dữ liệu GitHub đã liên kết. Review, hỗ trợ và nghiên cứu có thể tạo giá trị mà không cần merge.",
-        "byModel": "Mở rộng một nhóm để xem từng người. PR đã merge được liên kết với client, không phải với model."
-      },
-      "gatewayByTask": "Chi tiêu gateway theo công việc",
-      "spent": "Đã chi {{spend}}",
-      "sessionCount_other": "{{total}} session",
-      "prCount_other": "{{total}} PR đã merge",
-      "viaGateway": "{{gateway}} qua LiteLLM",
-      "viaGatewayAndSubscriptions": "{{gateway}} qua LiteLLM · {{subscriptions}} gói thuê bao trực tiếp",
-      "people": {
-        "loading": "Đang tải danh sách người…",
-        "error": "Không tải được danh sách người",
-        "empty": "Không có ai có chi tiêu được gắn nhãn"
-      }
-    },
-    "activity": {
-      "title": "Hoạt động gateway",
-      "subtitle": "{{name}} · {{period}} · UTC",
-      "metric": "Hiển thị hoạt động theo",
-      "sessions": "Session",
-      "spend": "Chi tiêu",
-      "day": "Ngày",
-      "byTask": {
-        "sessions": "Công việc của agent theo session",
-        "spend": "Công việc của agent theo chi tiêu"
-      },
-      "byModel": {
-        "sessions": "Mức dùng model theo session",
-        "spend": "Mức dùng model theo chi tiêu"
-      },
-      "notConnected": "Dữ liệu công việc hằng ngày theo loại việc và model chưa được kết nối."
-    },
-    "tasks": {
-      "feature": "Triển khai tính năng",
-      "debugging": "Debug",
-      "incident": "Ứng phó sự cố",
-      "code_review": "Review code",
-      "testing": "Kiểm thử và đánh giá",
-      "refactor": "Refactor và migration",
-      "infra": "Hạ tầng và DevOps",
-      "research": "Nghiên cứu và hỏi đáp",
-      "data": "Dữ liệu và phân tích",
-      "docs": "Tài liệu và trao đổi",
-      "unlabeled": "Chưa gắn nhãn",
-      "other": "Khác",
-      "empty": "Chưa có chi tiêu được gắn nhãn trong khoảng này"
     }
   }
 }
